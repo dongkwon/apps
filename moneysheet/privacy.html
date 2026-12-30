@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#faf9f5">
+<meta name="description" content="MoneySheet가 다루는 정보와 저장 위치 · What MoneySheet handles and where it is stored">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MoneySheet">
+<meta property="og:title" content="MoneySheet 개인정보처리방침 · Privacy Policy">
+<meta property="og:description" content="MoneySheet가 다루는 정보와 저장 위치 · What MoneySheet handles and where it is stored">
+<title>MoneySheet 개인정보처리방침 · Privacy Policy</title>
+<style>
+  :root { --ink: #1e1d1b; --ink-2: #62605b; --line: #e3dfd5; --canvas: #faf9f5; --purple: #6343e0; --lime: #d9f55b; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--canvas); color: var(--ink); font: 16px/1.7 Pretendard, system-ui, -apple-system, sans-serif; word-break: keep-all; overflow-wrap: anywhere; -webkit-text-size-adjust: 100%; }
+  main { max-width: 720px; margin: 0 auto; padding: 24px 20px 48px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 24px; }
+  header a { color: inherit; font-size: 18px; font-weight: 800; text-decoration: none; }
+  .lang { display: flex; gap: 8px; }
+  .lang button { min-height: 44px; padding: 0 16px; border: 1.5px solid var(--ink); border-radius: 999px; background: #fff; color: var(--ink); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+  .lang button[aria-pressed="true"] { background: var(--lime); }
+  h1 { margin: 0 0 12px; font-size: 28px; font-weight: 800; line-height: 1.35; letter-spacing: -.02em; }
+  h2 { margin: 32px 0 8px; font-size: 19px; line-height: 1.4; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--purple); }
+  .date, footer { color: var(--ink-2); font-size: 14px; }
+  .card { margin: 20px 0; padding: 20px; border: 1.5px solid var(--ink); border-radius: 24px; background: #fff; }
+  .card > :last-child { margin-bottom: 0; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1.5px solid var(--line); }
+  :focus-visible { outline: 2px solid var(--purple); outline-offset: 3px; }
+  html[data-lang="ko"] [data-for="en"], html[data-lang="en"] [data-for="ko"] { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <a href="./">MoneySheet</a>
+    <div class="lang"><button type="button" value="ko">한국어</button><button type="button" value="en">English</button></div>
+  </header>
+  <article data-for="ko" lang="ko">
+<h1>MoneySheet 개인정보처리방침</h1>
+    <p class="date">시행일: 2026년 12월 30일</p>
+    <p>Monoframe(이하 “개발사”)은 가계부 앱 MoneySheet(이하 “앱”)에서 사용자의 정보를 아래와 같이 다룹니다.</p>
+    <div class="card">
+      <p><strong>요약</strong></p>
+      <ul>
+        <li>가계부 기록은 사용자의 휴대폰과 사용자의 Google 시트에만 저장됩니다.</li>
+        <li>개발사는 가계부 기록, 알림, 이미지를 받거나 볼 수 있는 서버를 운영하지 않습니다.</li>
+        <li>광고나 이용 분석 도구를 쓰지 않으며, 정보를 판매하지 않습니다.</li>
+      </ul>
+    </div>
+    <h2>1. 앱이 다루는 정보와 목적</h2>
+    <ul>
+      <li><strong>가계부 기록:</strong> 날짜, 금액, 내용, 분류, 결제수단, 사용자 이름, 예산, 규칙. 가계부 기능을 제공하는 데 씁니다.</li>
+      <li><strong>Google 계정의 이름, 이메일, 로그인 정보:</strong> 로그인한 계정을 확인하고 Google 시트에 연결하는 데 씁니다. 로그인 정보는 휴대폰에만 보관합니다.</li>
+      <li><strong>함께 쓰는 사람의 이름과 이메일:</strong> 가계부를 함께 쓰는 사람을 보여 주고, 초대하거나 내보내는 데 씁니다.</li>
+      <li><strong>결제 알림(Android, 선택):</strong> 아래 3항에서 설명합니다.</li>
+      <li><strong>붙여 넣은 글, 고르거나 촬영한 이미지(선택):</strong> 거래 내용을 찾는 데만 쓰고 원본은 앱에 저장하지 않습니다.</li>
+      <li><strong>구매 정보:</strong> Pro 구매 여부를 확인하고 복원하는 데 씁니다. 결제는 Apple 또는 Google이 처리하며, 앱은 카드 번호를 받지 않습니다.</li>
+    </ul>
+    <h2>2. Google 사용자 데이터</h2>
+    <ul>
+      <li><strong>접근 범위:</strong> 앱이 만든 파일과 사용자가 직접 고른 파일에만 접근합니다(<code>drive.file</code> 권한). Google Drive의 다른 파일은 볼 수 없습니다.</li>
+      <li><strong>사용:</strong> 가계부 시트를 만들고 읽고 고치며, 사용자가 요청할 때 다른 사람에게 공유하는 데만 씁니다.</li>
+      <li><strong>저장:</strong> 시트는 사용자의 Google Drive에 있고, 빠르게 보여 주기 위한 사본을 휴대폰에 둡니다.</li>
+      <li><strong>공유:</strong> 사용자가 초대한 사람 외에는 누구에게도 제공하지 않습니다. 광고, 판매, AI 모델 학습에 쓰지 않습니다. 사용자가 Gemini 판독을 누르면 분류와 결제수단 이름이 4항과 같이 전송됩니다.</li>
+    </ul>
+    <p>앱이 Google API에서 받은 정보를 사용하고 전송하는 것은 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>과 그 안의 제한적 사용 요건을 따릅니다.</p>
+    <h2>3. 결제 알림 자동 기록 (Android)</h2>
+    <ul>
+      <li>사용자가 동의하고 휴대폰 설정에서 알림 접근을 허용한 경우에만 동작하며, 언제든 끌 수 있습니다.</li>
+      <li>허용한 앱의 알림 중 금액이 있는 것만 읽습니다. 문자와 메신저는 결제 문구도 있어야 합니다. 해당하지 않는 알림은 저장하지 않고 바로 버립니다.</li>
+      <li>기록한 알림의 원문은 휴대폰에만 7일 동안 보관합니다. 검토나 분류가 필요한 거래의 원문은 처리할 때까지 최대 30일 보관합니다.</li>
+      <li>알림에서 찾은 날짜, 가맹점, 금액, 결제수단은 가계부에 기록되며, Google 시트를 연결했다면 시트에도 저장됩니다. 알림 원문은 외부로 자동 전송하지 않습니다.</li>
+    </ul>
+    <h2>4. 외부 서비스로 전송하는 정보</h2>
+    <ul>
+      <li><strong>Google Drive·Sheets:</strong> 사용자가 Google 시트를 연결하면 가계부 기록을 사용자의 시트에 저장합니다.</li>
+      <li><strong>Google Gemini API(선택):</strong> 사용자가 자신의 API 키를 등록하고 <strong>Gemini 판독</strong> 버튼을 누를 때만 글이나 이미지와 분류·결제수단 이름을 전송합니다. 무료 등급에서는 전송한 내용이 Google의 제품 개선에 사용되고 사람이 검토할 수 있습니다. API 키는 휴대폰의 보안 저장소에만 보관합니다. 자세한 내용은 <a href="https://ai.google.dev/gemini-api/terms">Gemini API 약관</a>을 확인해 주세요.</li>
+      <li><strong>환율 조회(Frankfurter):</strong> 외화를 환산할 때 날짜와 통화 종류를 보냅니다. 금액과 거래 내용은 보내지 않습니다.</li>
+      <li><strong>Apple App Store·Google Play:</strong> Pro 구매와 복원을 처리합니다.</li>
+    </ul>
+    <p>인터넷으로 통신할 때는 IP 주소처럼 접속에 필요한 정보가 위 서비스에 함께 전달됩니다. 이 서비스들의 서버는 국외에 있을 수 있습니다.</p>
+    <h2>5. 보관과 삭제</h2>
+    <ul>
+      <li>휴대폰에 저장된 정보는 앱의 로그아웃(iOS는 Google 연결 해제)이나 앱 데이터 삭제를 쓰거나 앱을 지우면 삭제됩니다. 다만 iPhone은 앱만 지우면 로그인 정보와 API 키가 휴대폰의 보안 저장소에 남을 수 있으니, 먼저 앱에서 Google 연결을 해제하고 API 키를 삭제해 주세요. 휴대폰의 백업 설정에 따라 기기 백업에 일부가 포함될 수 있습니다.</li>
+      <li>Google 시트는 사용자의 파일이므로 앱을 지워도 남습니다. 필요 없으면 Google Drive에서 직접 삭제해 주세요.</li>
+      <li>앱에 준 권한은 앱에서 로그아웃하거나 <a href="https://myaccount.google.com/connections">Google 계정의 연결된 앱</a>에서 거둘 수 있습니다.</li>
+    </ul>
+    <h2>6. 안전 조치</h2>
+    <p>외부 서비스와의 통신은 HTTPS로 암호화하고, 로그인 정보와 API 키는 휴대폰의 안전한 영역에 보관합니다.</p>
+    <h2>7. 어린이</h2>
+    <p>앱은 어린이를 대상으로 하지 않습니다. Gemini 판독은 Google의 약관에 따라 만 18세 이상만 쓸 수 있습니다.</p>
+    <h2>8. 사용자의 권리와 문의</h2>
+    <p>가계부 기록은 앱이나 Google 시트에서 언제든 보고 고치고 지울 수 있습니다. 개인정보에 관한 문의나 요청은 아래로 보내 주세요.</p>
+    <p>개인정보 보호 담당: Monoframe · <a href="mailto:support@mono-frame.com">support@mono-frame.com</a></p>
+    <h2>9. 변경</h2>
+    <p>이 방침이 바뀌면 이 페이지에 새 내용과 시행일을 올립니다. 다루는 정보가 크게 달라지면 앱에서도 알립니다.</p>
+  </article>
+  <article data-for="en" lang="en">
+<h1>MoneySheet Privacy Policy</h1>
+    <p class="date">Effective date: December 30, 2026</p>
+    <p>This policy explains how Monoframe (“we”) handles your information in MoneySheet (the “app”), a household ledger app.</p>
+    <div class="card">
+      <p><strong>Summary</strong></p>
+      <ul>
+        <li>Your ledger is stored only on your phone and in your own Google Sheets.</li>
+        <li>We do not run any server that receives or can view your ledger, notifications, or images.</li>
+        <li>We use no advertising or analytics tools, and we do not sell your information.</li>
+      </ul>
+    </div>
+    <h2>1. Information the app handles, and why</h2>
+    <ul>
+      <li><strong>Ledger records:</strong> dates, amounts, descriptions, categories, payment methods, user names, budgets, and rules, used to provide the ledger.</li>
+      <li><strong>Google Account name, email, and sign-in credentials:</strong> used to identify the signed-in account and to connect to Google Sheets. Credentials are kept only on your phone.</li>
+      <li><strong>Names and emails of people you share with:</strong> used to show who shares the ledger, and to invite or remove them.</li>
+      <li><strong>Payment notifications (Android, optional):</strong> see section 3.</li>
+      <li><strong>Text you paste and images you choose or take (optional):</strong> used only to find transaction details. The app does not keep the originals.</li>
+      <li><strong>Purchase status:</strong> used to confirm and restore Pro. Apple or Google processes the payment, and the app never receives your card number.</li>
+    </ul>
+    <h2>2. Google user data</h2>
+    <ul>
+      <li><strong>Access:</strong> the app can access only the files it created and the files you choose (the <code>drive.file</code> permission). It cannot see any other file in your Google Drive.</li>
+      <li><strong>Use:</strong> only to create, read, and update your ledger spreadsheet, and to share it with others when you ask.</li>
+      <li><strong>Storage:</strong> the spreadsheet stays in your Google Drive. A copy is kept on your phone so that it opens quickly.</li>
+      <li><strong>Sharing:</strong> we provide it to no one except the people you invite. It is not used for advertising, sold, or used to train AI models. When you tap Gemini reading, your category and payment method names are sent as described in section 4.</li>
+    </ul>
+    <p>MoneySheet’s use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+    <h2>3. Automatic recording of payment notifications (Android)</h2>
+    <ul>
+      <li>This works only after you agree and allow notification access in your phone’s settings. You can turn it off at any time.</li>
+      <li>The app reads only notifications that contain an amount, from the apps you allow. Text and messenger notifications must also contain payment wording. All other notifications are discarded immediately without being stored.</li>
+      <li>The original text of a recorded notification is kept only on your phone, for 7 days. If the transaction needs review or a category, the text is kept until you handle it, for up to 30 days.</li>
+      <li>The date, merchant, amount, and payment method found in a notification are saved to your ledger, including your Google spreadsheet if connected. The original text is not sent anywhere automatically.</li>
+    </ul>
+    <h2>4. Information sent to other services</h2>
+    <ul>
+      <li><strong>Google Drive and Sheets:</strong> if you connect Google Sheets, your ledger is saved to your own spreadsheet.</li>
+      <li><strong>Google Gemini API (optional):</strong> only when you have registered your own API key and tap the <strong>Gemini</strong> reading button, the app sends the text or image together with your category and payment method names. On the free tier, Google may use what is sent to improve its products, and people may review it. Your API key is kept only in your phone’s secure storage. See the <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a>.</li>
+      <li><strong>Exchange rates (Frankfurter):</strong> to convert a foreign currency, the app sends the date and the currencies. Amounts and transaction details are not sent.</li>
+      <li><strong>Apple App Store and Google Play:</strong> process and restore Pro purchases.</li>
+    </ul>
+    <p>As with any internet connection, these services also receive connection details such as your IP address. Their servers may be located outside your country.</p>
+    <h2>5. Retention and deletion</h2>
+    <ul>
+      <li>Information on your phone is deleted when you sign out (on iOS, disconnect Google), delete the app’s data, or uninstall the app. On iPhone, sign-in credentials and your API key may remain in the phone’s secure storage if you only uninstall the app, so disconnect Google and remove the API key in the app first. Depending on your phone’s backup settings, some of it may be included in your device backup.</li>
+      <li>The spreadsheet is your own file and remains after you uninstall the app. You can delete it in Google Drive.</li>
+      <li>You can withdraw the app’s access by signing out in the app, or from <a href="https://myaccount.google.com/connections">your Google Account’s connected apps</a>.</li>
+    </ul>
+    <h2>6. Security</h2>
+    <p>Connections to other services are encrypted with HTTPS. Sign-in credentials and API keys are kept in protected storage on your phone.</p>
+    <h2>7. Children</h2>
+    <p>The app is not directed to children. Under Google’s terms, Gemini reading may be used only by people aged 18 or older.</p>
+    <h2>8. Your rights and contact</h2>
+    <p>You can view, correct, and delete your ledger at any time in the app or in Google Sheets. Send privacy questions or requests to:</p>
+    <p>Monoframe · <a href="mailto:support@mono-frame.com">support@mono-frame.com</a></p>
+    <h2>9. Changes</h2>
+    <p>If this policy changes, we will post the new version and its effective date on this page. If the information we handle changes significantly, we will also tell you in the app.</p>
+  </article>
+  <footer>
+<p>Monoframe · <a href="mailto:support@mono-frame.com">support@mono-frame.com</a> · <a href="./">MoneySheet</a></p>
+  </footer>
+</main>
+<script>
+  // 스크립트가 꺼져 있으면 두 언어가 모두 보인다.
+  const set = (lang) => {
+    document.documentElement.lang = document.documentElement.dataset.lang = lang;
+    for (const button of document.querySelectorAll('.lang button')) button.setAttribute('aria-pressed', button.value === lang);
+  };
+  for (const button of document.querySelectorAll('.lang button')) button.addEventListener('click', () => set(button.value));
+  set(/^ko/i.test(navigator.language) ? 'ko' : 'en');
+</script>
+</body>
+</html>
