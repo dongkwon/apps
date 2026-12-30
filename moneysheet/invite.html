@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#faf9f5">
+<!-- 메신저의 미리보기 카드. 가계부 이름은 넣지 않는다. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MoneySheet">
+<meta property="og:title" content="MoneySheet 가계부 초대 · Invitation">
+<meta property="og:description" content="함께 쓰는 가계부에 초대받았어요. You’re invited to a shared ledger.">
+<title>MoneySheet</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #faf9f5; color: #1e1d1b; font: 16px/1.6 system-ui, -apple-system, sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+  main { max-width: 440px; margin: 0 auto; padding: 48px 20px 32px; }
+  .brand { margin: 0 0 20px; font-size: 18px; font-weight: 800; }
+  .card { padding: 24px 20px; border: 1.5px solid #1e1d1b; border-radius: 24px; background: #fff; }
+  .tag { display: inline-block; margin: 0 0 12px; padding: 4px 12px; border: 1.5px solid #1e1d1b; border-radius: 999px; background: #d9f55b; font-size: 13px; font-weight: 700; }
+  h1 { margin: 0 0 16px; font-size: 24px; line-height: 1.35; }
+  ol { margin: 0 0 24px; padding: 0; list-style: none; }
+  li { margin: 0 0 6px; }
+  a { display: block; padding: 14px; border: 1.5px solid #1e1d1b; border-radius: 999px; background: #6343e0; color: #fff; font-weight: 700; text-align: center; text-decoration: none; }
+  a + a { margin-top: 12px; background: #fff; color: #1e1d1b; }
+  a:focus-visible { outline: 3px solid #1e1d1b; outline-offset: 3px; }
+  .help { margin: 16px 4px 0; color: #66635c; font-size: 13px; }
+  [hidden] { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <p class="brand">MoneySheet</p>
+  <div class="card">
+    <p class="tag" id="tag" hidden></p>
+    <h1 id="title">MoneySheet</h1>
+    <ol id="steps" hidden></ol>
+    <a id="open" hidden></a>
+    <a id="store" hidden></a>
+  </div>
+  <p class="help" id="help" hidden></p>
+</main>
+<script>
+  // 스토어에 출시한 뒤 주소를 넣으면 설치 버튼이 나온다.
+  const stores = { android: '', ios: '' };
+  // 가계부 이름이 있을 때 제목, 없을 때 제목, 꼬리표, 순서, 열기, 설치, 도움말, 잘못된 링크.
+  const texts = {
+    "ko": ["‘{}’에 초대받았어요", "함께 쓰는 가계부에 초대받았어요", "함께 쓰는 가계부", "1. MoneySheet 앱을 설치하세요.|2. 이 화면으로 돌아와 아래 버튼을 누르세요.|3. 초대받은 Google 계정으로 로그인하세요.", "앱에서 열기", "앱 설치하기", "버튼이 동작하지 않으면 받은 초대 메시지를 모두 복사한 뒤, 앱의 연결 화면에서 붙여 넣으세요.", "초대 링크가 올바르지 않습니다. 보낸 사람에게 링크를 다시 받아 주세요."],
+    "en": ["You’re invited to “{}”", "You’re invited to a shared ledger", "Shared ledger", "1. Install the MoneySheet app.|2. Come back here and tap the button below.|3. Sign in with the Google account that was invited.", "Open in the app", "Get the app", "If the button does not work, copy the whole invitation message and paste it on the connect screen in the app.", "This invitation link is not valid. Please ask the sender for a new one."],
+    "ja": ["「{}」に招待されました", "共有家計簿に招待されました", "共有家計簿", "1. MoneySheetアプリをインストールします。|2. この画面に戻り、下のボタンを押します。|3. 招待されたGoogleアカウントでログインします。", "アプリで開く", "アプリを入手", "ボタンが動作しない場合は、招待メッセージをすべてコピーし、アプリの接続画面で貼り付けてください。", "招待リンクが正しくありません。送信者にもう一度リンクをもらってください。"],
+    "zh-Hans": ["您收到了“{}”的邀请", "您收到了共享账本的邀请", "共享账本", "1. 安装 MoneySheet 应用。|2. 返回此页面，点击下方按钮。|3. 使用受邀的 Google 账号登录。", "在应用中打开", "获取应用", "如果按钮无效，请复制整条邀请消息，并在应用的连接页面中粘贴。", "邀请链接无效，请让发送者重新发送链接。"],
+    "zh-Hant": ["您收到了「{}」的邀請", "您收到了共用帳本的邀請", "共用帳本", "1. 安裝 MoneySheet 應用程式。|2. 返回此頁面，點選下方按鈕。|3. 使用受邀的 Google 帳號登入。", "在應用程式中開啟", "取得應用程式", "如果按鈕無效，請複製整則邀請訊息，並在應用程式的連接畫面中貼上。", "邀請連結無效，請讓傳送者重新傳送連結。"],
+    "es": ["Te han invitado a «{}»", "Te han invitado a un libro compartido", "Libro compartido", "1. Instala la app MoneySheet.|2. Vuelve aquí y toca el botón.|3. Inicia sesión con la cuenta de Google invitada.", "Abrir en la app", "Obtener la app", "Si el botón no funciona, copia todo el mensaje de invitación y pégalo en la pantalla de conexión de la app.", "El enlace no es válido. Pide uno nuevo a quien te invitó."],
+    "ru": ["Вас пригласили в «{}»", "Вас пригласили в общую книгу учёта", "Общая книга учёта", "1. Установите приложение MoneySheet.|2. Вернитесь сюда и нажмите кнопку ниже.|3. Войдите в приглашённый аккаунт Google.", "Открыть в приложении", "Установить приложение", "Если кнопка не работает, скопируйте всё сообщение с приглашением и вставьте его на экране подключения в приложении.", "Ссылка недействительна. Попросите отправителя прислать новую."],
+    "de": ["Du wurdest zu „{}“ eingeladen", "Du wurdest zu einem gemeinsamen Haushaltsbuch eingeladen", "Gemeinsames Haushaltsbuch", "1. Installiere die App MoneySheet.|2. Kehre hierher zurück und tippe auf die Schaltfläche.|3. Melde dich mit dem eingeladenen Google-Konto an.", "In der App öffnen", "App laden", "Wenn die Schaltfläche nicht funktioniert, kopiere die ganze Einladungsnachricht und füge sie in der App auf dem Verbindungsbildschirm ein.", "Der Einladungslink ist ungültig. Bitte den Absender um einen neuen."],
+  };
+  const locale = navigator.language || 'en';
+  const lang = /^zh/i.test(locale) ? (/hant|tw|hk|mo/i.test(locale) ? 'zh-Hant' : 'zh-Hans') : locale.slice(0, 2).toLowerCase();
+  const [named, unnamed, tag, steps, open, install, help, invalid] = texts[lang] || texts.en;
+  document.documentElement.lang = texts[lang] ? lang : 'en';
+
+  const show = (key, value) => {
+    const element = document.getElementById(key);
+    element.textContent = value;
+    element.hidden = false;
+    return element;
+  };
+  function render() {
+    // `#` 뒤의 내용은 웹서버로 가지 않는다. 앱을 여는 데만 쓴다.
+    const query = new URLSearchParams(location.hash.slice(1) || location.search);
+    const id = query.get('spreadsheetId') || '';
+    const name = query.get('sheetName') || '';
+    for (const key of ['tag', 'steps', 'open', 'store', 'help']) document.getElementById(key).hidden = true;
+    if (!/^[A-Za-z0-9_-]{20,}$/.test(id)) {
+      show('title', invalid);
+      return;
+    }
+    show('tag', tag);
+    show('title', name ? named.replace('{}', () => name) : unnamed);
+    show('steps', '').append(...steps.split('|').map((step) => {
+      const item = document.createElement('li');
+      item.textContent = step;
+      return item;
+    }));
+    show('open', open).href = `moneysheet://invite?spreadsheetId=${id}` + (name ? `&sheetName=${encodeURIComponent(name)}` : '');
+    const store = /iPhone|iPad|iPod/i.test(navigator.userAgent) ? stores.ios : stores.android;
+    if (store) show('store', install).href = store;
+    show('help', help);
+  }
+  addEventListener('hashchange', render);
+  render();
+</script>
+</body>
+</html>
