@@ -42,14 +42,14 @@
   </header>
   <article data-for="ko" lang="ko">
 <h1>MoneySheet 개인정보처리방침</h1>
-    <p class="date">시행일: 2026년 12월 30일</p>
+    <p class="date">시행일: 2026년 12월 31일</p>
     <p>Monoframe(이하 “개발사”)은 가계부 앱 MoneySheet(이하 “앱”)에서 사용자의 정보를 아래와 같이 다룹니다.</p>
     <div class="card">
       <p><strong>요약</strong></p>
       <ul>
         <li>가계부 기록은 사용자의 휴대폰과 사용자의 Google 시트에만 저장됩니다.</li>
         <li>개발사는 가계부 기록, 알림, 이미지를 받거나 볼 수 있는 서버를 운영하지 않습니다.</li>
-        <li>광고나 이용 분석 도구를 쓰지 않으며, 정보를 판매하지 않습니다.</li>
+        <li>무료로 쓰는 동안 Google AdMob 광고가 나옵니다. 가계부 기록, 알림, 이미지, Google 계정 정보는 광고에 쓰지 않으며 판매하지 않습니다.</li>
       </ul>
     </div>
     <h2>1. 앱이 다루는 정보와 목적</h2>
@@ -60,6 +60,7 @@
       <li><strong>결제 알림(Android, 선택):</strong> 아래 3항에서 설명합니다.</li>
       <li><strong>붙여 넣은 글, 고르거나 촬영한 이미지(선택):</strong> 거래 내용을 찾는 데만 쓰고 원본은 앱에 저장하지 않습니다.</li>
       <li><strong>구매 정보:</strong> Pro 구매 여부를 확인하고 복원하는 데 씁니다. 결제는 Apple 또는 Google이 처리하며, 앱은 카드 번호를 받지 않습니다.</li>
+      <li><strong>광고 관련 정보:</strong> 광고를 보여 주기 위해 Google이 휴대폰에서 수집합니다. 아래 5항에서 설명합니다.</li>
     </ul>
     <h2>2. Google 사용자 데이터</h2>
     <ul>
@@ -82,34 +83,44 @@
       <li><strong>Google Gemini API(선택):</strong> 사용자가 자신의 API 키를 등록하고 <strong>Gemini 판독</strong> 버튼을 누를 때만 글이나 이미지와 분류·결제수단 이름을 전송합니다. 무료 등급에서는 전송한 내용이 Google의 제품 개선에 사용되고 사람이 검토할 수 있습니다. API 키는 휴대폰의 보안 저장소에만 보관합니다. 자세한 내용은 <a href="https://ai.google.dev/gemini-api/terms">Gemini API 약관</a>을 확인해 주세요.</li>
       <li><strong>환율 조회(Frankfurter):</strong> 외화를 환산할 때 날짜와 통화 종류를 보냅니다. 금액과 거래 내용은 보내지 않습니다.</li>
       <li><strong>Apple App Store·Google Play:</strong> Pro 구매와 복원을 처리합니다.</li>
+      <li><strong>Google AdMob:</strong> 광고를 보여 줍니다. 전달되는 정보는 5항에서 설명합니다.</li>
     </ul>
     <p>인터넷으로 통신할 때는 IP 주소처럼 접속에 필요한 정보가 위 서비스에 함께 전달됩니다. 이 서비스들의 서버는 국외에 있을 수 있습니다.</p>
-    <h2>5. 보관과 삭제</h2>
+    <h2>5. 광고</h2>
+    <ul>
+      <li><strong>수집하는 정보:</strong> 광고가 나올 때 Google AdMob이 IP 주소(대략적인 위치를 추정하는 데 쓰일 수 있음), 광고 ID 같은 기기 식별자, 앱 실행과 광고를 누른 기록, 오류와 성능 정보를 자동으로 수집합니다.</li>
+      <li><strong>목적:</strong> Google은 이 정보를 광고 제공, 분석, 부정 클릭 방지에 씁니다.</li>
+      <li><strong>맞춤형이 아닌 광고:</strong> 앱은 관심사에 맞춘 광고가 아닌 일반 광고만 요청합니다. 일반 광고에서도 같은 광고가 반복되는 횟수를 제한하고 결과를 집계하는 데 광고 ID가 쓰일 수 있습니다.</li>
+      <li><strong>보내지 않는 정보:</strong> 가계부 기록, 결제 알림, 글과 이미지, Google 계정의 이름과 이메일은 광고를 위해 보내지 않습니다.</li>
+      <li><strong>선택:</strong> Android에서는 휴대폰 설정의 광고 메뉴에서 광고 ID를 재설정하거나 삭제할 수 있습니다. Pro를 구매하면 앱이 광고를 요청하지 않습니다.</li>
+    </ul>
+    <p>Google이 수집한 정보는 Google의 방침에 따라 보관됩니다. 자세한 내용은 <a href="https://policies.google.com/technologies/partner-sites">Google이 파트너 앱에서 정보를 사용하는 방법</a>을 확인해 주세요.</p>
+    <h2>6. 보관과 삭제</h2>
     <ul>
       <li>휴대폰에 저장된 정보는 앱의 로그아웃(iOS는 Google 연결 해제)이나 앱 데이터 삭제를 쓰거나 앱을 지우면 삭제됩니다. 다만 iPhone은 앱만 지우면 로그인 정보와 API 키가 휴대폰의 보안 저장소에 남을 수 있으니, 먼저 앱에서 Google 연결을 해제하고 API 키를 삭제해 주세요. 휴대폰의 백업 설정에 따라 기기 백업에 일부가 포함될 수 있습니다.</li>
       <li>Google 시트는 사용자의 파일이므로 앱을 지워도 남습니다. 필요 없으면 Google Drive에서 직접 삭제해 주세요.</li>
       <li>앱에 준 권한은 앱에서 로그아웃하거나 <a href="https://myaccount.google.com/connections">Google 계정의 연결된 앱</a>에서 거둘 수 있습니다.</li>
     </ul>
-    <h2>6. 안전 조치</h2>
+    <h2>7. 안전 조치</h2>
     <p>외부 서비스와의 통신은 HTTPS로 암호화하고, 로그인 정보와 API 키는 휴대폰의 안전한 영역에 보관합니다.</p>
-    <h2>7. 어린이</h2>
+    <h2>8. 어린이</h2>
     <p>앱은 어린이를 대상으로 하지 않습니다. Gemini 판독은 Google의 약관에 따라 만 18세 이상만 쓸 수 있습니다.</p>
-    <h2>8. 사용자의 권리와 문의</h2>
+    <h2>9. 사용자의 권리와 문의</h2>
     <p>가계부 기록은 앱이나 Google 시트에서 언제든 보고 고치고 지울 수 있습니다. 개인정보에 관한 문의나 요청은 아래로 보내 주세요.</p>
     <p>개인정보 보호 담당: Monoframe · <a href="mailto:mono@mono-frame.com">mono@mono-frame.com</a></p>
-    <h2>9. 변경</h2>
+    <h2>10. 변경</h2>
     <p>이 방침이 바뀌면 이 페이지에 새 내용과 시행일을 올립니다. 다루는 정보가 크게 달라지면 앱에서도 알립니다.</p>
   </article>
   <article data-for="en" lang="en">
 <h1>MoneySheet Privacy Policy</h1>
-    <p class="date">Effective date: December 30, 2026</p>
+    <p class="date">Effective date: December 31, 2026</p>
     <p>This policy explains how Monoframe (“we”) handles your information in MoneySheet (the “app”), a household ledger app.</p>
     <div class="card">
       <p><strong>Summary</strong></p>
       <ul>
         <li>Your ledger is stored only on your phone and in your own Google Sheets.</li>
         <li>We do not run any server that receives or can view your ledger, notifications, or images.</li>
-        <li>We use no advertising or analytics tools, and we do not sell your information.</li>
+        <li>The free version shows ads from Google AdMob. We never use your ledger, notifications, images, or Google Account information for ads, and we do not sell them.</li>
       </ul>
     </div>
     <h2>1. Information the app handles, and why</h2>
@@ -120,6 +131,7 @@
       <li><strong>Payment notifications (Android, optional):</strong> see section 3.</li>
       <li><strong>Text you paste and images you choose or take (optional):</strong> used only to find transaction details. The app does not keep the originals.</li>
       <li><strong>Purchase status:</strong> used to confirm and restore Pro. Apple or Google processes the payment, and the app never receives your card number.</li>
+      <li><strong>Advertising information:</strong> collected from your phone by Google to show ads. See section 5.</li>
     </ul>
     <h2>2. Google user data</h2>
     <ul>
@@ -142,22 +154,32 @@
       <li><strong>Google Gemini API (optional):</strong> only when you have registered your own API key and tap the <strong>Gemini</strong> reading button, the app sends the text or image together with your category and payment method names. On the free tier, Google may use what is sent to improve its products, and people may review it. Your API key is kept only in your phone’s secure storage. See the <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a>.</li>
       <li><strong>Exchange rates (Frankfurter):</strong> to convert a foreign currency, the app sends the date and the currencies. Amounts and transaction details are not sent.</li>
       <li><strong>Apple App Store and Google Play:</strong> process and restore Pro purchases.</li>
+      <li><strong>Google AdMob:</strong> shows ads. Section 5 explains what it receives.</li>
     </ul>
     <p>As with any internet connection, these services also receive connection details such as your IP address. Their servers may be located outside your country.</p>
-    <h2>5. Retention and deletion</h2>
+    <h2>5. Advertising</h2>
+    <ul>
+      <li><strong>What is collected:</strong> when ads are shown, Google AdMob automatically collects your IP address (which may be used to estimate your general location), device identifiers such as the advertising ID, app launches and taps on ads, and crash and performance information.</li>
+      <li><strong>Why:</strong> Google uses this information for advertising, analytics, and fraud prevention.</li>
+      <li><strong>Non-personalized ads:</strong> the app requests only ads that are not based on your interests. Even for these ads, the advertising ID may be used to limit how often you see the same ad and to produce combined reports.</li>
+      <li><strong>What is not sent:</strong> your ledger, payment notifications, text, images, and Google Account name and email are never sent for advertising.</li>
+      <li><strong>Your choices:</strong> on Android, you can reset or delete the advertising ID in the Ads section of your phone’s settings. If you buy Pro, the app stops requesting ads.</li>
+    </ul>
+    <p>Google keeps the information it collects under its own policies. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
+    <h2>6. Retention and deletion</h2>
     <ul>
       <li>Information on your phone is deleted when you sign out (on iOS, disconnect Google), delete the app’s data, or uninstall the app. On iPhone, sign-in credentials and your API key may remain in the phone’s secure storage if you only uninstall the app, so disconnect Google and remove the API key in the app first. Depending on your phone’s backup settings, some of it may be included in your device backup.</li>
       <li>The spreadsheet is your own file and remains after you uninstall the app. You can delete it in Google Drive.</li>
       <li>You can withdraw the app’s access by signing out in the app, or from <a href="https://myaccount.google.com/connections">your Google Account’s connected apps</a>.</li>
     </ul>
-    <h2>6. Security</h2>
+    <h2>7. Security</h2>
     <p>Connections to other services are encrypted with HTTPS. Sign-in credentials and API keys are kept in protected storage on your phone.</p>
-    <h2>7. Children</h2>
+    <h2>8. Children</h2>
     <p>The app is not directed to children. Under Google’s terms, Gemini reading may be used only by people aged 18 or older.</p>
-    <h2>8. Your rights and contact</h2>
+    <h2>9. Your rights and contact</h2>
     <p>You can view, correct, and delete your ledger at any time in the app or in Google Sheets. Send privacy questions or requests to:</p>
     <p>Monoframe · <a href="mailto:mono@mono-frame.com">mono@mono-frame.com</a></p>
-    <h2>9. Changes</h2>
+    <h2>10. Changes</h2>
     <p>If this policy changes, we will post the new version and its effective date on this page. If the information we handle changes significantly, we will also tell you in the app.</p>
   </article>
   <footer>
