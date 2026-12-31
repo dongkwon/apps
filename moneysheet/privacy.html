@@ -67,7 +67,7 @@
       <li><strong>접근 범위:</strong> 앱이 만든 파일과 사용자가 직접 고른 파일에만 접근합니다(<code>drive.file</code> 권한). Google Drive의 다른 파일은 볼 수 없습니다.</li>
       <li><strong>사용:</strong> 가계부 시트를 만들고 읽고 고치며, 사용자가 요청할 때 다른 사람에게 공유하는 데만 씁니다.</li>
       <li><strong>저장:</strong> 시트는 사용자의 Google Drive에 있고, 빠르게 보여 주기 위한 사본을 휴대폰에 둡니다.</li>
-      <li><strong>공유:</strong> 사용자가 초대한 사람 외에는 누구에게도 제공하지 않습니다. 광고, 판매, AI 모델 학습에 쓰지 않습니다. 사용자가 Gemini 판독을 누르면 분류와 결제수단 이름이 4항과 같이 전송됩니다.</li>
+      <li><strong>공유:</strong> 사용자가 초대한 사람 외에는 누구에게도 제공하지 않습니다. 광고, 판매, AI 모델 학습에 쓰지 않습니다. 사용자가 Gemini 판독을 누르거나 다른 앱에서 이미지를 공유하면 분류와 결제수단 이름이 4항과 같이 전송됩니다.</li>
     </ul>
     <p>앱이 Google API에서 받은 정보를 사용하고 전송하는 것은 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>과 그 안의 제한적 사용 요건을 따릅니다.</p>
     <h2>3. 결제 알림 자동 기록 (Android)</h2>
@@ -80,7 +80,7 @@
     <h2>4. 외부 서비스로 전송하는 정보</h2>
     <ul>
       <li><strong>Google Drive·Sheets:</strong> 사용자가 Google 시트를 연결하면 가계부 기록을 사용자의 시트에 저장합니다.</li>
-      <li><strong>Google Gemini API(선택):</strong> 사용자가 자신의 API 키를 등록하고 <strong>Gemini 판독</strong> 버튼을 누를 때만 글이나 이미지와 분류·결제수단 이름을 전송합니다. 무료 등급에서는 전송한 내용이 Google의 제품 개선에 사용되고 사람이 검토할 수 있습니다. API 키는 휴대폰의 보안 저장소에만 보관합니다. 자세한 내용은 <a href="https://ai.google.dev/gemini-api/terms">Gemini API 약관</a>을 확인해 주세요.</li>
+      <li><strong>Google Gemini API(선택):</strong> 사용자가 자신의 API 키를 등록하고 <strong>Gemini 판독</strong> 버튼을 누르거나 다른 앱에서 MoneySheet로 이미지를 공유할 때만 글이나 이미지와 분류·결제수단 이름을 전송합니다. 무료 등급에서는 전송한 내용이 Google의 제품 개선에 사용되고 사람이 검토할 수 있습니다. API 키는 휴대폰의 보안 저장소에만 보관합니다. 자세한 내용은 <a href="https://ai.google.dev/gemini-api/terms">Gemini API 약관</a>을 확인해 주세요.</li>
       <li><strong>환율 조회(Frankfurter):</strong> 외화를 환산할 때 날짜와 통화 종류를 보냅니다. 금액과 거래 내용은 보내지 않습니다.</li>
       <li><strong>Apple App Store·Google Play:</strong> Pro 구매와 복원을 처리합니다.</li>
       <li><strong>Google AdMob:</strong> 광고를 보여 줍니다. 전달되는 정보는 5항에서 설명합니다.</li>
@@ -139,7 +139,7 @@
       <li><strong>Access:</strong> the app can access only the files it created and the files you choose (the <code>drive.file</code> permission). It cannot see any other file in your Google Drive.</li>
       <li><strong>Use:</strong> only to create, read, and update your ledger spreadsheet, and to share it with others when you ask.</li>
       <li><strong>Storage:</strong> the spreadsheet stays in your Google Drive. A copy is kept on your phone so that it opens quickly.</li>
-      <li><strong>Sharing:</strong> we provide it to no one except the people you invite. It is not used for advertising, sold, or used to train AI models. When you tap Gemini reading, your category and payment method names are sent as described in section 4.</li>
+      <li><strong>Sharing:</strong> we provide it to no one except the people you invite. It is not used for advertising, sold, or used to train AI models. When you tap Gemini reading or share an image from another app, your category and payment method names are sent as described in section 4.</li>
     </ul>
     <p>MoneySheet’s use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
     <h2>3. Automatic recording of payment notifications (Android)</h2>
@@ -152,7 +152,7 @@
     <h2>4. Information sent to other services</h2>
     <ul>
       <li><strong>Google Drive and Sheets:</strong> if you connect Google Sheets, your ledger is saved to your own spreadsheet.</li>
-      <li><strong>Google Gemini API (optional):</strong> only when you have registered your own API key and tap the <strong>Gemini</strong> reading button, the app sends the text or image together with your category and payment method names. On the free tier, Google may use what is sent to improve its products, and people may review it. Your API key is kept only in your phone’s secure storage. See the <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a>.</li>
+      <li><strong>Google Gemini API (optional):</strong> only when you have registered your own API key and either tap the <strong>Gemini</strong> reading button or share an image to MoneySheet from another app, the app sends the text or image together with your category and payment method names. On the free tier, Google may use what is sent to improve its products, and people may review it. Your API key is kept only in your phone’s secure storage. See the <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a>.</li>
       <li><strong>Exchange rates (Frankfurter):</strong> to convert a foreign currency, the app sends the date and the currencies. Amounts and transaction details are not sent.</li>
       <li><strong>Apple App Store and Google Play:</strong> process and restore Pro purchases.</li>
       <li><strong>Google AdMob:</strong> shows ads. Section 5 explains what it receives.</li>
