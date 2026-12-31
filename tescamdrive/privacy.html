@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f1e4">
+<meta name="description" content="TesCam Drive가 다루는 정보와 처리 방법 · What TesCam Drive handles and how it is processed">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TesCam Drive">
+<meta property="og:title" content="TesCam Drive 개인정보처리방침 · Privacy Policy">
+<meta property="og:description" content="TesCam Drive가 다루는 정보와 처리 방법 · What TesCam Drive handles and how it is processed">
+<title>TesCam Drive 개인정보처리방침 · Privacy Policy</title>
+<style>
+  :root { --ink: #1e1d1b; --ink-2: #62605b; --line: #dcd5c4; --canvas: #f6f1e4; --purple: #6343e0; --lime: #d9f55b; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--canvas); color: var(--ink); font: 16px/1.7 Pretendard, system-ui, -apple-system, sans-serif; word-break: keep-all; overflow-wrap: anywhere; -webkit-text-size-adjust: 100%; }
+  main { max-width: 720px; margin: 0 auto; padding: 24px 20px 48px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 24px; }
+  .brand { font-size: 18px; font-weight: 800; }
+  .lang { display: flex; gap: 8px; }
+  .lang button { min-height: 44px; padding: 0 16px; border: 1.5px solid var(--ink); border-radius: 999px; background: #fff; color: var(--ink); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+  .lang button[aria-pressed="true"] { background: var(--lime); }
+  h1 { margin: 0 0 12px; font-size: 28px; font-weight: 800; line-height: 1.35; letter-spacing: -.02em; }
+  h2 { margin: 32px 0 8px; font-size: 19px; line-height: 1.4; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--purple); }
+  .date, footer { color: var(--ink-2); font-size: 14px; }
+  .card { margin: 20px 0; padding: 20px; border: 1.5px solid var(--ink); border-radius: 24px; background: #fff; }
+  .card > :last-child { margin-bottom: 0; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1.5px solid var(--line); }
+  :focus-visible { outline: 2px solid var(--purple); outline-offset: 3px; }
+  html[data-lang="ko"] [data-for="en"], html[data-lang="en"] [data-for="ko"] { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <span class="brand">TesCam Drive</span>
+    <div class="lang"><button type="button" value="ko">한국어</button><button type="button" value="en">English</button></div>
+  </header>
+  <article data-for="ko" lang="ko">
+<h1>TesCam Drive 개인정보처리방침</h1>
+<p class="date">최종 수정일: 2026년 12월 21일</p>
+<p><strong>TesCam Drive</strong>(이하 “앱”)는 이용자의 개인정보를 소중히 여기며, 관련 개인정보 보호 법령과 Google Play 및 Apple App Store를 비롯한 앱 마켓의 개발자 정책을 준수합니다. 본 개인정보처리방침은 앱이 어떤 정보에 접근하고, 이를 어떻게 처리하며, 이용자의 개인정보를 어떻게 보호하는지 설명합니다.</p>
+<p>TesCam Drive는 독립적으로 개발된 앱이며 Tesla, Inc.와 제휴 관계가 없고, Tesla, Inc.의 보증이나 후원을 받지 않습니다.</p>
+<div class="card">
+<p><strong>요약</strong></p>
+<ul>
+<li>앱은 자체 서버를 운영하지 않으며, 개인정보를 자체 서버에 수집하거나 저장하지 않습니다.</li>
+<li>영상은 이용자의 기기와 이용자가 선택한 Google Drive에만 저장됩니다. 영상 내용은 Tesla로 전송되지 않습니다.</li>
+<li>광고(Google AdMob)와 앱 분석(Firebase)을 위해 Google이 기기 식별자 등 일부 정보를 수집할 수 있습니다.</li>
+</ul>
+</div>
+
+<h2>1. 처리하는 정보와 처리 방법</h2>
+<p>앱은 자체 서버를 운영하지 않으며, 이름, 주민등록번호, 연락처 등의 개인정보를 자체 서버에 수집하거나 저장하지 않습니다.</p>
+<ul>
+<li><strong>Google 계정 정보(OAuth 2.0)</strong>
+<ul>
+<li>앱은 Google Drive 백업 기능을 제공하기 위해서만 Google 계정 인증 정보(이메일 주소 및 프로필 식별자)를 사용합니다.
+</li>
+<li>인증은 전적으로 Google 공식 로그인 SDK를 통해 처리됩니다. 이용자의 로그인 정보는 다른 제3자 서버로 전송되거나 저장되지 않습니다.
+</li></ul>
+</li>
+<li><strong>Tesla 계정(암호화된 블랙박스 영상 재생)</strong>
+<ul>
+<li>암호화된 블랙박스 영상을 재생하려는 경우, 이용자는 앱 안에서 Tesla 공식 로그인 페이지(dashcam.tesla.com)를 통해 로그인합니다.
+</li>
+<li>앱은 발급된 액세스 토큰, 계정 이메일, 토큰 만료 시각을 기기의 보안 저장소(iOS Keychain / Android Keystore)에만 저장합니다.
+</li>
+<li>영상을 복호화하기 위해 앱은 영상 헤더에 포함된 암호화 키 식별자를 Tesla 서버로 전송하고 복호화 키를 받으며, 이 키는 기기의 보안 저장소에 보관됩니다. <strong>영상 내용은 Tesla를 포함한 어떤 서버로도 전송되지 않습니다.</strong>
+</li>
+<li>복호화된 영상은 재생을 위해 기기에 일시적으로만 보관되며 자동으로 삭제됩니다.
+</li>
+<li>차량에서 블랙박스 암호화를 끄면 그 이후 녹화된 영상은 Tesla에 로그인하지 않고도 재생할 수 있습니다.
+</li></ul>
+</li>
+<li><strong>저장공간 접근 및 권한</strong>
+<ul>
+<li>앱은 이용자의 허락을 받아 연결된 Tesla USB 드라이브의 블랙박스 및 감시 모드 영상 파일을 읽고 씁니다.
+</li>
+<li>영상 파일은 이용자의 기기에만 저장되거나 이용자가 선택한 Google Drive 계정으로 직접 전송됩니다. 미디어 파일은 다른 제3자 서버로 업로드되지 않습니다.
+</li></ul>
+</li>
+<li><strong>위치 및 주행 데이터</strong>
+<ul>
+<li>블랙박스 영상에는 차량이 기록한 위치 데이터(도시, 도로명, 좌표)와 주행 데이터(속도 등)가 포함될 수 있습니다.
+</li>
+<li>앱은 재생 중 화면에 표시하기 위해 이 데이터를 기기에서만 읽으며 어떤 서버로도 전송하지 않습니다. 영상을 Google Drive에 백업하면 이 데이터는 이용자 본인의 Drive에 저장된 원본 영상 파일 안에 그대로 남습니다.
+</li></ul>
+</li>
+<li><strong>Google AdMob(광고)</strong>
+<ul>
+<li>앱은 무료 서비스 제공과 지속적인 유지 관리를 위해 Google AdMob SDK를 사용합니다.
+</li>
+<li>Google AdMob은 광고를 표시하고 부정 트래픽을 방지하기 위해 광고 식별자(ADID/IDFA), IP 주소, 광고 상호작용 데이터를 수집할 수 있습니다.
+</li></ul>
+</li>
+<li><strong>Firebase Analytics 및 Crashlytics(Google LLC)</strong>
+<ul>
+<li>앱은 앱 이용 현황을 파악하고 비정상 종료 문제를 해결하기 위해 Firebase를 사용합니다.
+</li>
+<li>여기에는 비정상 종료 로그, 기기 모델, OS 버전, 앱 버전, 앱 이용 이벤트, 앱 인스턴스 식별자가 포함될 수 있습니다. 영상 파일이나 계정 로그인 정보는 포함되지 않습니다.
+</li></ul>
+</li></ul>
+
+<h2>2. 이용 목적</h2>
+<p>정보와 권한은 다음 목적으로만 사용됩니다.</p>
+<ul>
+<li>Tesla USB 블랙박스 영상을 탐색하고 이용자가 선택한 Google Drive 폴더에 백업
+</li>
+<li>암호화된 블랙박스 영상을 기기에서 복호화하여 재생
+</li>
+<li>업로드 알림과 진행 상황을 표시하기 위한 백그라운드(포그라운드) 서비스 실행
+</li>
+<li>Google AdMob을 통한 앱 내 광고 제공
+</li>
+<li>앱 개선을 위한 안정성 및 이용 현황 분석
+</li></ul>
+
+<h2>3. 보유, 삭제 및 이용자의 권리</h2>
+<ul>
+<li><strong>보유:</strong> 로그인 토큰, 복호화 키, 앱 설정은 기기의 로컬 저장소와 보안 저장소에만 보관됩니다.
+</li>
+<li><strong>삭제:</strong>
+<ul>
+<li>설정에서 Tesla 계정 연결을 해제하면 저장된 Tesla 액세스 토큰, 보관된 복호화 키, 복호화된 임시 영상, Tesla 로그인 세션이 삭제됩니다.
+</li>
+<li>Google에서 로그아웃하면 기기에 저장된 Google 인증 정보가 삭제됩니다.
+</li>
+<li>앱을 삭제하면 기기에 저장된 모든 데이터가 삭제됩니다.
+</li>
+<li>Google Drive에 백업한 영상은 앱을 삭제한 뒤에도 이용자 본인의 Drive에 남으며, 언제든지 Google Drive에서 직접 삭제할 수 있습니다.
+</li></ul>
+</li>
+<li><strong>요청:</strong> 이용자는 아래 이메일로 연락하여 앱과 관련된 데이터의 삭제를 언제든지 요청할 수 있습니다. 요청은 지체 없이 처리합니다.
+</li></ul>
+
+<h2>4. 제3자 서비스</h2>
+<p>앱은 기능 제공에 필요한 다음 서비스를 제외하고, 이용자의 동의 없이 정보를 제3자와 공유하지 않습니다.</p>
+<ul>
+<li><strong>Google LLC(Google Drive API):</strong> 이용자 개인 Google Drive로 직접 백업
+</li>
+<li><strong>Google LLC(Google AdMob):</strong> 앱 내 광고
+</li>
+<li><strong>Google LLC(Firebase Analytics 및 Crashlytics):</strong> 앱 이용 분석 및 비정상 종료 보고
+</li>
+<li><strong>Tesla, Inc.(dashcam.tesla.com):</strong> 계정 로그인 및 암호화된 블랙박스 영상의 복호화 키
+</li></ul>
+<p>각 서비스는 자체 개인정보처리방침에 따라 정보를 처리합니다.</p>
+
+<h2>5. 아동의 개인정보</h2>
+<p>앱은 만 13세 미만(또는 해당 국가에서 요구하는 최소 연령 미만) 아동을 대상으로 하지 않으며, 아동의 개인정보를 고의로 수집하지 않습니다.</p>
+
+<h2>6. 개인정보처리방침의 변경</h2>
+<p>법령이나 앱 기능이 변경되면 본 개인정보처리방침을 수정할 수 있습니다. 변경 사항은 수정일과 함께 이 페이지에 게시된 때부터 효력이 발생합니다.</p>
+
+<h2>7. 문의처</h2>
+<p>본 개인정보처리방침이나 이용자의 데이터에 관한 문의 또는 요청은 아래로 연락해 주세요.</p>
+<ul>
+<li><strong>개발자 / 조직:</strong> monoframe
+</li>
+<li><strong>이메일:</strong> <a href="mailto:mono@mono-frame.com">mono@mono-frame.com</a>
+</li></ul>
+  </article>
+  <article data-for="en" lang="en">
+<h1>TesCam Drive Privacy Policy</h1>
+<p class="date">Last Updated: December 21, 2026</p>
+<p><strong>TesCam Drive</strong> ("the App") values your privacy and complies with applicable personal data protection laws and app marketplace developer policies, including those of Google Play and the Apple App Store. This Privacy Policy explains what information the App accesses, how it is handled, and how your privacy is protected.</p>
+<p>TesCam Drive is an independent app and is not affiliated with, endorsed by, or sponsored by Tesla, Inc.</p>
+<div class="card">
+<p><strong>Summary</strong></p>
+<ul>
+<li>The App does not operate its own servers and does not collect or store personal information on any server of its own.</li>
+<li>Videos are stored only on your device and in the Google Drive you choose. Video content is never sent to Tesla.</li>
+<li>Google may collect some information, such as device identifiers, for advertising (Google AdMob) and app analytics (Firebase).</li>
+</ul>
+</div>
+
+<h2>1. Information Handled and How It Is Processed</h2>
+<p>The App does not operate its own servers and does not collect or store personal information, such as names, national identification numbers or contact details, on any server of its own.</p>
+<ul>
+<li><strong>Google Account Information (OAuth 2.0)</strong>
+<ul>
+<li>The App uses your Google account authentication (email address and profile identifier) only to provide Google Drive backup.
+</li>
+<li>Authentication is handled entirely through Google's official sign-in SDK. Your credentials are never sent to or stored on any other third-party server.
+</li></ul>
+</li>
+<li><strong>Tesla Account (Encrypted Dashcam Playback)</strong>
+<ul>
+<li>If you choose to play encrypted dashcam clips, you sign in through Tesla's official sign-in page (dashcam.tesla.com) inside the App.
+</li>
+<li>The App stores the resulting access token, account email, and token expiry only in your device's secure storage (iOS Keychain / Android Keystore).
+</li>
+<li>To decrypt a clip, the App sends the encryption key identifiers contained in the clip header to Tesla's server and receives the decryption key, which is cached in secure storage on your device. <strong>Video content is never sent to Tesla or any other server.</strong>
+</li>
+<li>Decrypted videos are kept temporarily on your device only for playback and are deleted automatically.
+</li>
+<li>If you turn off Dashcam Encryption in your vehicle, clips recorded afterward can be played without signing in to Tesla.
+</li></ul>
+</li>
+<li><strong>Storage Access and Permissions</strong>
+<ul>
+<li>With your permission, the App reads and writes dashcam and Sentry Mode video files on the connected Tesla USB drive.
+</li>
+<li>Video files are stored only on your device or transferred directly to the Google Drive account you choose. No media files are uploaded to any other third-party server.
+</li></ul>
+</li>
+<li><strong>Location and Driving Data</strong>
+<ul>
+<li>Dashcam clips may contain location data (city, street, coordinates) and driving data (such as speed) recorded by your vehicle.
+</li>
+<li>The App reads this data only on your device to display it during playback and does not send it to any server. If you back up clips to Google Drive, this data stays inside the original video files stored in your own Drive.
+</li></ul>
+</li>
+<li><strong>Google AdMob (Advertising)</strong>
+<ul>
+<li>The App uses the Google AdMob SDK to support free service and ongoing maintenance.
+</li>
+<li>Google AdMob may collect advertising identifiers (ADID/IDFA), IP addresses, and ad interaction data to show ads and prevent fraudulent traffic.
+</li></ul>
+</li>
+<li><strong>Firebase Analytics and Crashlytics (Google LLC)</strong>
+<ul>
+<li>The App uses Firebase to understand app usage and to fix crashes.
+</li>
+<li>This may include crash logs, device model, OS version, app version, app usage events, and an app instance identifier. It does not include your video files or account credentials.
+</li></ul>
+</li></ul>
+
+<h2>2. Purposes of Use</h2>
+<p>Information and permissions are used only for the following purposes:</p>
+<ul>
+<li>Browsing Tesla USB dashcam clips and backing them up to the Google Drive folder you choose.
+</li>
+<li>Decrypting and playing encrypted dashcam clips on your device.
+</li>
+<li>Running a background (foreground) service to show upload notifications and progress.
+</li>
+<li>Serving in-app advertisements through Google AdMob.
+</li>
+<li>Analyzing app stability and usage to improve the App.
+</li></ul>
+
+<h2>3. Data Retention, Deletion, and Your Rights</h2>
+<ul>
+<li><strong>Retention:</strong> Login tokens, decryption keys, and app settings are kept only in your device's local storage and secure storage.
+</li>
+<li><strong>Deletion:</strong>
+<ul>
+<li>Disconnecting your Tesla account in Settings deletes the stored Tesla access token, cached decryption keys, decrypted temporary videos, and the Tesla sign-in session.
+</li>
+<li>Signing out of Google deletes the Google authentication information stored on the device.
+</li>
+<li>Uninstalling the App deletes all data stored on the device.
+</li>
+<li>Videos you backed up to Google Drive remain in your own Drive after you uninstall the App, and you can delete them from Google Drive at any time.
+</li></ul>
+</li>
+<li><strong>Requests:</strong> You may request the deletion of any data related to the App at any time by contacting us at the email address below. We will handle your request without undue delay.
+</li></ul>
+
+<h2>4. Third-Party Services</h2>
+<p>The App does not share your information with any third party without your consent, except through the following services required for its features:</p>
+<ul>
+<li><strong>Google LLC (Google Drive API):</strong> Direct backup to your personal Google Drive.
+</li>
+<li><strong>Google LLC (Google AdMob):</strong> In-app advertising.
+</li>
+<li><strong>Google LLC (Firebase Analytics and Crashlytics):</strong> App usage analysis and crash reporting.
+</li>
+<li><strong>Tesla, Inc. (dashcam.tesla.com):</strong> Account sign-in and decryption keys for encrypted dashcam clips.
+</li></ul>
+<p>Each service handles information under its own privacy policy.</p>
+
+<h2>5. Children's Privacy</h2>
+<p>The App is not directed at children under 13 (or the minimum age required in your country), and we do not knowingly collect personal information from children.</p>
+
+<h2>6. Changes to This Policy</h2>
+<p>We may update this Privacy Policy when laws or App features change. Changes take effect when they are posted on this page, together with the updated date.</p>
+
+<h2>7. Contact</h2>
+<p>If you have any questions or requests about this Privacy Policy or your data, please contact:</p>
+<ul>
+<li><strong>Developer / Organization:</strong> monoframe
+</li>
+<li><strong>Email:</strong> <a href="mailto:mono@mono-frame.com">mono@mono-frame.com</a>
+</li></ul>
+  </article>
+  <footer>
+<p>monoframe · <a href="mailto:mono@mono-frame.com">mono@mono-frame.com</a> · TesCam Drive</p>
+  </footer>
+</main>
+<script>
+  // 스크립트가 꺼져 있으면 두 언어가 모두 보인다.
+  const set = (lang) => {
+    document.documentElement.lang = document.documentElement.dataset.lang = lang;
+    for (const button of document.querySelectorAll('.lang button')) button.setAttribute('aria-pressed', button.value === lang);
+  };
+  for (const button of document.querySelectorAll('.lang button')) button.addEventListener('click', () => set(button.value));
+  // 앱에서 열면 앱 언어가 `lang`으로 온다. 한국어가 아니면 모두 영어를 먼저 보여 준다.
+  const wanted = new URLSearchParams(location.search).get('lang') || navigator.language;
+  set(/^ko\b/i.test(wanted) ? 'ko' : 'en');
+</script>
+</body>
+</html>
