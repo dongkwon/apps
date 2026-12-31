@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.monoframe.moneysheet",
+      "sha256_cert_fingerprints": [
+        "92:EA:04:79:E9:59:D7:99:82:4F:DF:CE:19:DF:36:B4:0A:24:D5:36:0D:3D:3C:4C:DF:C4:27:2F:88:67:68:A8",
+        "71:D9:02:08:AA:A7:B2:C9:C9:0E:1D:DC:D7:41:CD:A5:A8:30:14:EF:41:A9:07:DF:04:13:9A:64:AC:31:D8:37"
+      ]
+    }
+  }
+]

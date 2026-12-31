@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "635Z48YK59.com.mono-frame.moneysheet"
+        ],
+        "components": [
+          {
+            "/": "/moneysheet/invite.html"
+          }
+        ]
+      }
+    ]
+  }
+}
