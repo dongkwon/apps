@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#faf9f5">
+<meta name="theme-color" content="#f6f1e4">
 <meta name="description" content="내 Google 시트에 기록하는 가계부 앱 · A household ledger app that keeps your records in your own Google Sheets">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MoneySheet">
@@ -11,7 +11,7 @@
 <meta property="og:description" content="내 Google 시트에 기록하는 가계부 앱 · A household ledger app that keeps your records in your own Google Sheets">
 <title>MoneySheet</title>
 <style>
-  :root { --ink: #1e1d1b; --ink-2: #62605b; --line: #e3dfd5; --canvas: #faf9f5; --purple: #6343e0; --lime: #d9f55b; }
+  :root { --ink: #1e1d1b; --ink-2: #62605b; --line: #dcd5c4; --canvas: #f6f1e4; --purple: #6343e0; --lime: #d9f55b; }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--canvas); color: var(--ink); font: 16px/1.7 Pretendard, system-ui, -apple-system, sans-serif; word-break: keep-all; overflow-wrap: anywhere; -webkit-text-size-adjust: 100%; }
   main { max-width: 720px; margin: 0 auto; padding: 24px 20px 48px; }
@@ -83,7 +83,9 @@
     for (const button of document.querySelectorAll('.lang button')) button.setAttribute('aria-pressed', button.value === lang);
   };
   for (const button of document.querySelectorAll('.lang button')) button.addEventListener('click', () => set(button.value));
-  set(/^ko/i.test(navigator.language) ? 'ko' : 'en');
+  // 앱에서 열면 앱 언어가 `lang`으로 온다. 한국어가 아니면 모두 영어를 먼저 보여 준다.
+  const wanted = new URLSearchParams(location.search).get('lang') || navigator.language;
+  set(/^ko/i.test(wanted) ? 'ko' : 'en');
 </script>
 </body>
 </html>
