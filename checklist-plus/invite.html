@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#1a1f26">
+<!-- 메신저의 미리보기 카드 -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Checklist Plus">
+<meta property="og:title" content="Checklist Plus - Project Invitation">
+<meta property="og:description" content="Collaborate on checklists and tasks together!">
+<meta property="og:image" content="https://apps.mono-frame.com/checklist-plus/app_logo.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1024">
+<meta name="twitter:card" content="summary">
+<title>Checklist Plus</title>
+<style>
+  :root { --ink: #fff; --ink-2: #9eabb8; --line: #3b4552; --canvas: #1a1f26; --card: #242b35; --mint: #00e5bc; --coral: #fa8072; color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--canvas); color: var(--ink); font: 16px/1.55 Pretendard, system-ui, -apple-system, sans-serif; word-break: keep-all; overflow-wrap: anywhere; -webkit-text-size-adjust: 100%; }
+  main { display: flex; flex-direction: column; justify-content: center; min-height: 100vh; min-height: 100svh; max-width: 440px; margin: 0 auto; padding: 24px 20px calc(24px + env(safe-area-inset-bottom)); }
+  .card { padding: 28px 22px 22px; border: 1.5px solid var(--line); border-radius: 24px; background: var(--card); }
+  .logo { display: block; width: 80px; height: 80px; margin: 0 auto 18px; border-radius: 20px; }
+  .tag { width: fit-content; margin: 0 auto 12px; padding: 4px 12px; border-radius: 999px; background: rgba(250, 128, 114, .18); color: var(--coral); font-size: 13px; font-weight: 700; }
+  h1 { margin: 0; font-size: 24px; font-weight: 800; line-height: 1.4; letter-spacing: -.02em; text-align: center; text-wrap: balance; }
+  .text { margin: 10px 0 0; color: var(--ink-2); text-align: center; }
+  ol { margin: 24px 0 0; padding: 0; list-style: none; counter-reset: step; }
+  li { position: relative; padding: 2px 0 16px 42px; counter-increment: step; }
+  li:last-child { padding-bottom: 0; }
+  li::before { content: counter(step); position: absolute; z-index: 1; top: 0; left: 0; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--mint); color: var(--canvas); font-size: 14px; font-weight: 800; line-height: 1; }
+  li:not(:last-child)::after { content: ""; position: absolute; top: 28px; bottom: 0; left: 13.25px; width: 1.5px; background: var(--line); }
+  .button { display: flex; align-items: center; justify-content: center; min-height: 52px; margin-top: 24px; padding: 12px 20px; border: 1.5px solid var(--coral); border-radius: 999px; background: var(--coral); color: var(--canvas); font-weight: 700; text-align: center; text-decoration: none; -webkit-tap-highlight-color: transparent; }
+  .button:active { opacity: .8; }
+  #store { border-color: var(--mint); background: transparent; color: var(--mint); }
+  #open:not([hidden]) + #store { margin-top: 10px; }
+  a:focus-visible { outline: 2px solid var(--mint); outline-offset: 3px; }
+  .help { margin: 14px 8px 0; color: var(--ink-2); font-size: 13px; text-align: center; }
+  .help a { color: inherit; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <img class="logo" src="app_logo.png" alt="">
+    <p class="tag" id="tag" hidden></p>
+    <h1 id="title">Checklist Plus</h1>
+    <p class="text" id="text" hidden></p>
+    <ol id="steps" role="list" hidden></ol>
+    <a class="button" id="open" hidden></a>
+    <a class="button" id="store" hidden></a>
+  </div>
+  <p class="help" id="help" hidden></p>
+  <p class="help"><a id="privacy" href="privacy.html">Privacy Policy &amp; Terms of Service</a></p>
+</main>
+<script>
+  const stores = {
+    android: 'https://play.google.com/store/apps/details?id=com.monoframe.checklistplus',
+    ios: 'https://apps.apple.com/app/id6828873732',
+  };
+  const texts = {
+    en: {
+      tag: 'Valid for 6 hours',
+      title: 'You’re invited to a shared checklist',
+      steps: ['Install the Checklist Plus app.', 'Come back here and tap the button below.', 'Sign in to join the project.'],
+      open: 'Open in the app',
+      store: 'Get the app',
+      help: 'If the link has expired, ask the sender for a new one.',
+      intro: 'Create checklists and complete them together.',
+      invalid: 'This invitation link is not valid. Please ask the sender for a new one.',
+      privacy: 'Privacy Policy & Terms of Service',
+    },
+    ko: {
+      tag: '유효시간 6시간',
+      title: '함께 쓰는 체크리스트에 초대받았어요',
+      steps: ['Checklist Plus 앱을 설치하세요.', '이 화면으로 돌아와 아래 버튼을 누르세요.', '로그인하면 프로젝트에 참여합니다.'],
+      open: '앱에서 열기',
+      store: '앱 설치하기',
+      help: '링크가 만료되었다면 보낸 사람에게 새 링크를 받아 주세요.',
+      intro: '체크리스트를 만들고 함께 완료해 보세요.',
+      invalid: '초대 링크가 올바르지 않습니다. 보낸 사람에게 링크를 다시 받아 주세요.',
+      privacy: '개인정보처리방침 및 이용약관',
+    },
+  };
+  // 한국어가 아니면 모두 영어로 보여 준다.
+  const lang = /^ko\b/i.test(navigator.language) ? 'ko' : 'en';
+  const t = texts[lang];
+  document.documentElement.lang = lang;
+
+  const show = (key, value) => {
+    const element = document.getElementById(key);
+    element.textContent = value;
+    element.hidden = false;
+    return element;
+  };
+
+  const token = new URLSearchParams(location.search).get('token');
+  const valid = /^[A-Za-z0-9_-]+$/.test(token || '');
+  // iPad는 Mac으로 표시될 수 있어 함께 App Store로 보낸다.
+  const isApple = /iPhone|iPad|iPod|Macintosh/i.test(navigator.userAgent);
+  show('store', t.store).href = isApple ? stores.ios : stores.android;
+  show('privacy', t.privacy);
+
+  if (valid) {
+    show('tag', t.tag);
+    show('title', t.title);
+    show('steps', '').append(...t.steps.map((step) => {
+      const item = document.createElement('li');
+      item.textContent = step;
+      return item;
+    }));
+    const link = `io.supabase.checklistplus://invite?token=${token}`;
+    show('open', t.open).href = link;
+    show('help', t.help);
+    // 휴대폰에서는 앱을 바로 열어 본다. 열리지 않으면 이 화면의 버튼을 쓴다.
+    if (/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)) location.href = link;
+  } else {
+    // 토큰 없이 들어오면 앱 소개를, 토큰이 잘못되면 안내를 보여 준다.
+    show('text', token === null ? t.intro : t.invalid);
+  }
+</script>
+</body>
+</html>
