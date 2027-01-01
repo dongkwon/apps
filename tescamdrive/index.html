@@ -29,6 +29,8 @@
   .date, footer { color: var(--ink-2); font-size: 14px; }
   .card { margin: 20px 0; padding: 20px; border: 1.5px solid var(--line); border-radius: 24px; background: var(--card); }
   .card > :last-child { margin-bottom: 0; }
+  .stores { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0; }
+  .store { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; border-radius: 999px; background: var(--accent); color: var(--on-accent); font-weight: 700; text-decoration: none; }
   footer { margin-top: 40px; padding-top: 16px; border-top: 1.5px solid var(--line); }
   :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
   html[data-lang="ko"] [data-for="en"], html[data-lang="en"] [data-for="ko"] { display: none; }
@@ -43,6 +45,10 @@
   <article data-for="ko" lang="ko">
 <h1>Tesla 블랙박스 영상을 휴대폰에서</h1>
     <p>TesCam Drive는 Tesla USB에 저장된 블랙박스와 감시 모드 영상을 휴대폰에서 바로 보고, 내 Google Drive에 백업하는 앱입니다.</p>
+    <div class="stores">
+      <a class="store" href="https://apps.apple.com/app/id6823472317">App Store</a>
+      <a class="store" href="https://play.google.com/store/apps/details?id=com.monoframe.tescamdrive">Google Play</a>
+    </div>
     <div class="card">
       <ul>
         <li>Tesla USB를 휴대폰에 연결해 여러 카메라 영상을 한 화면에서 함께 봅니다.</li>
@@ -67,6 +73,10 @@
   <article data-for="en" lang="en">
 <h1>Your Tesla dashcam clips, on your phone</h1>
     <p>TesCam Drive lets you watch the dashcam and Sentry Mode clips on your Tesla USB drive right on your phone, and back them up to your own Google Drive.</p>
+    <div class="stores">
+      <a class="store" href="https://apps.apple.com/app/id6823472317">App Store</a>
+      <a class="store" href="https://play.google.com/store/apps/details?id=com.monoframe.tescamdrive">Google Play</a>
+    </div>
     <div class="card">
       <ul>
         <li>Connect your Tesla USB drive to your phone and watch multiple cameras together on one screen.</li>
