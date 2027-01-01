@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1a1f26">
+<meta name="description" content="함께 쓰고 함께 완료하는 체크리스트 앱 · A checklist app for getting things done together">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Checklist Plus">
+<meta property="og:title" content="Checklist Plus">
+<meta property="og:description" content="함께 쓰고 함께 완료하는 체크리스트 앱 · A checklist app for getting things done together">
+<meta property="og:image" content="https://apps.mono-frame.com/checklist-plus/app_logo.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1024">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="app_logo.png">
+<title>Checklist Plus</title>
+<style>
+  :root { --ink: #fff; --ink-2: #9eabb8; --body: #cbd5e1; --line: #3b4552; --canvas: #1a1f26; --card: #242b35; --mint: #00e5bc; color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--canvas); color: var(--body); font: 16px/1.7 Pretendard, system-ui, -apple-system, sans-serif; word-break: keep-all; overflow-wrap: anywhere; -webkit-text-size-adjust: 100%; }
+  main { max-width: 720px; margin: 0 auto; padding: 24px 20px 48px; }
+  header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 24px; }
+  .brand { display: flex; align-items: center; gap: 10px; color: var(--ink); font-size: 18px; font-weight: 800; text-decoration: none; }
+  .brand img { width: 36px; height: 36px; border-radius: 9px; }
+  .lang { display: flex; gap: 8px; }
+  .lang button { min-height: 44px; padding: 0 16px; border: 1.5px solid var(--line); border-radius: 999px; background: var(--card); color: var(--ink); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+  .lang button[aria-pressed="true"] { border-color: var(--mint); background: var(--mint); color: var(--canvas); }
+  h1 { margin: 0 0 12px; color: var(--ink); font-size: 28px; font-weight: 800; line-height: 1.35; letter-spacing: -.02em; }
+  h2 { margin: 32px 0 8px; color: var(--ink); font-size: 19px; line-height: 1.4; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  strong { color: var(--ink); }
+  a { color: var(--mint); }
+  a strong { color: inherit; }
+  .card { margin: 20px 0; padding: 20px; border: 1.5px solid var(--line); border-radius: 24px; background: var(--card); }
+  .card > :last-child, .card li:last-child { margin-bottom: 0; }
+  .stores { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0; }
+  .store { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; border-radius: 999px; background: var(--mint); color: var(--canvas); font-weight: 700; text-decoration: none; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1.5px solid var(--line); color: var(--ink-2); font-size: 14px; }
+  :focus-visible { outline: 2px solid var(--mint); outline-offset: 3px; }
+  html[data-lang="ko"] [data-for="en"], html[data-lang="en"] [data-for="ko"] { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <a class="brand" href="./"><img src="app_logo.png" alt="">Checklist Plus</a>
+    <div class="lang"><button type="button" value="ko" lang="ko">한국어</button><button type="button" value="en" lang="en">English</button></div>
+  </header>
+  <article data-for="ko" lang="ko">
+    <h1>함께 쓰고 함께 완료하는 체크리스트</h1>
+    <p>Checklist Plus는 할 일을 그룹과 프로젝트로 정리하고, 친구·가족·동료와 나눠서 완료하는 체크리스트 앱입니다.</p>
+    <div class="stores">
+      <a class="store" href="https://apps.apple.com/app/id6828873732">App Store</a>
+      <a class="store" href="https://play.google.com/store/apps/details?id=com.monoframe.checklistplus">Google Play</a>
+    </div>
+    <div class="card">
+      <ul>
+        <li>업무, 여행, 장보기 같은 할 일을 그룹과 프로젝트로 나눠 정리합니다.</li>
+        <li>할 일을 완료할 때마다 프로젝트가 얼마나 진행됐는지 막대로 보여 줍니다.</li>
+        <li>초대 링크를 보내 하나의 체크리스트를 함께 씁니다.</li>
+        <li>밀어서 수정하거나 삭제하고, 끌어서 순서를 바꿉니다.</li>
+        <li>가입하지 않고 게스트로 먼저 써 볼 수도 있습니다.</li>
+      </ul>
+    </div>
+    <h2>무료와 프리미엄</h2>
+    <p>무료로 쓰는 동안 배너 광고가 나오며, 만들 수 있는 그룹과 프로젝트 수에 제한이 있습니다. 초대받은 프로젝트에는 무료로 참여할 수 있습니다.</p>
+    <p><strong>프리미엄</strong>은 정기 결제가 아니라 <strong>한 번 구매하면 평생</strong> 쓸 수 있습니다. 광고가 사라지고, 그룹과 프로젝트를 제한 없이 만들며, 다른 사람을 초대할 수 있습니다.</p>
+    <h2>계정과 개인정보</h2>
+    <p>계정은 체크리스트를 저장하고 다른 사람과 함께 쓰는 데 사용합니다. 앱 설정에서 언제든지 계정과 데이터를 삭제할 수 있습니다. 자세한 내용은 <a href="privacy.html">개인정보처리방침 및 이용약관</a>을 확인해 주세요.</p>
+    <h2 id="support-ko">문의 및 지원</h2>
+    <div class="card">
+      <p>사용 방법, 오류, 결제, 개인정보에 관한 문의와 의견을 메일로 보내 주세요.</p>
+      <p><a href="mailto:mono@mono-frame.com?subject=%5BChecklist%20Plus%5D"><strong>mono@mono-frame.com</strong></a></p>
+      <p>휴대폰 기종과 앱 버전(설정 화면 맨 아래)을 함께 적어 주시면 더 빨리 확인할 수 있습니다. 카드 번호나 비밀번호는 보내지 마세요.</p>
+    </div>
+  </article>
+  <article data-for="en" lang="en">
+    <h1>Checklists you share and finish together</h1>
+    <p>Checklist Plus is a checklist app that organizes your tasks into groups and projects, and lets you share the work with friends, family, and coworkers.</p>
+    <div class="stores">
+      <a class="store" href="https://apps.apple.com/app/id6828873732">App Store</a>
+      <a class="store" href="https://play.google.com/store/apps/details?id=com.monoframe.checklistplus">Google Play</a>
+    </div>
+    <div class="card">
+      <ul>
+        <li>Organize tasks for work, travel, shopping, and more into groups and projects.</li>
+        <li>See how far along each project is with a progress bar that fills as you complete tasks.</li>
+        <li>Send an invite link and use one checklist together.</li>
+        <li>Swipe to edit or delete, and drag to change the order.</li>
+        <li>Try it first as a guest, without signing up.</li>
+      </ul>
+    </div>
+    <h2>Free and Premium</h2>
+    <p>The free version shows banner ads and limits how many groups and projects you can create. Joining a project you are invited to is free.</p>
+    <p><strong>Premium</strong> is not a subscription. <strong>Buy it once and keep it for life.</strong> It removes ads, lets you create unlimited groups and projects, and lets you invite other people.</p>
+    <h2>Your account and privacy</h2>
+    <p>Your account is used to save your checklists and share them with others. You can delete your account and data at any time in the app’s settings. See the <a href="privacy.html">Privacy Policy &amp; Terms of Service</a> for details.</p>
+    <h2 id="support-en">Contact and support</h2>
+    <div class="card">
+      <p>Email us with questions or feedback about using the app, errors, purchases, or privacy.</p>
+      <p><a href="mailto:mono@mono-frame.com?subject=%5BChecklist%20Plus%5D"><strong>mono@mono-frame.com</strong></a></p>
+      <p>Including your phone model and the app version (at the bottom of Settings) helps us find the problem faster. Please do not send card numbers or passwords.</p>
+    </div>
+  </article>
+  <footer>
+    <p>monoframe · <a href="mailto:mono@mono-frame.com">mono@mono-frame.com</a> · <a href="privacy.html">개인정보처리방침 / Privacy Policy</a></p>
+  </footer>
+</main>
+<script>
+  // 스크립트가 꺼져 있으면 두 언어가 모두 보인다.
+  const buttons = document.querySelectorAll('.lang button');
+  const set = (lang) => {
+    document.documentElement.lang = document.documentElement.dataset.lang = lang;
+    for (const button of buttons) button.setAttribute('aria-pressed', button.value === lang);
+  };
+  for (const button of buttons) button.addEventListener('click', () => set(button.value));
+  // 한국어가 아니면 모두 영어를 먼저 보여 준다.
+  const wanted = new URLSearchParams(location.search).get('lang') || navigator.language;
+  set(/^ko\b/i.test(wanted) ? 'ko' : 'en');
+</script>
+</body>
+</html>

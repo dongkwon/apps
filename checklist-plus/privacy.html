@@ -16,7 +16,7 @@
   body { margin: 0; background: var(--canvas); color: var(--body); font: 16px/1.7 Pretendard, system-ui, -apple-system, sans-serif; word-break: keep-all; overflow-wrap: anywhere; -webkit-text-size-adjust: 100%; }
   main { max-width: 720px; margin: 0 auto; padding: 24px 20px 48px; }
   header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 24px; }
-  .brand { display: flex; align-items: center; gap: 10px; color: var(--ink); font-size: 18px; font-weight: 800; }
+  .brand { display: flex; align-items: center; gap: 10px; color: var(--ink); font-size: 18px; font-weight: 800; text-decoration: none; }
   .brand img { width: 36px; height: 36px; border-radius: 9px; }
   .lang { display: flex; gap: 8px; }
   .lang button { min-height: 44px; padding: 0 16px; border: 1.5px solid var(--line); border-radius: 999px; background: var(--card); color: var(--ink); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
@@ -41,7 +41,7 @@
 <body>
 <main>
   <header>
-    <div class="brand"><img src="app_logo.png" alt="">Checklist Plus</div>
+    <a class="brand" href="./"><img src="app_logo.png" alt="">Checklist Plus</a>
     <div class="lang"><button type="button" value="ko" lang="ko">한국어</button><button type="button" value="en" lang="en">English</button></div>
   </header>
   <article data-for="ko" lang="ko">
@@ -294,6 +294,8 @@
     for (const button of buttons) button.setAttribute('aria-pressed', button.value === lang);
   };
   for (const button of buttons) button.addEventListener('click', () => set(button.value));
+  // 앱 안에서 열었을 때는(`lang`이 있음) 소개 페이지로 나가지 않게 한다.
+  if (new URLSearchParams(location.search).has('lang')) document.querySelector('.brand').removeAttribute('href');
   // 앱에서 열면 앱 언어가 `lang`으로 온다. 한국어가 아니면 모두 영어로 보여 준다.
   const wanted = new URLSearchParams(location.search).get('lang') || navigator.language;
   set(/^ko\b/i.test(wanted) ? 'ko' : 'en');
