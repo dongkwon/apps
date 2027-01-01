@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#131313">
+<meta name="description" content="Tesla 블랙박스 영상을 보고 Google Drive에 백업하는 앱 · Watch Tesla dashcam clips and back them up to Google Drive">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TesCam Drive">
+<meta property="og:title" content="TesCam Drive">
+<meta property="og:description" content="Tesla 블랙박스 영상을 보고 Google Drive에 백업하는 앱 · Watch Tesla dashcam clips and back them up to Google Drive">
+<title>TesCam Drive</title>
+<style>
+  :root { --ink: #e5e2e1; --ink-2: #988e90; --line: #3a3a3f; --canvas: #131313; --card: #1c1b1b; --accent: #fff; --on-accent: #0e0e0e; color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--canvas); color: var(--ink); font: 16px/1.7 Pretendard, system-ui, -apple-system, sans-serif; word-break: keep-all; overflow-wrap: anywhere; -webkit-text-size-adjust: 100%; }
+  main { max-width: 720px; margin: 0 auto; padding: 24px 20px 48px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 24px; }
+  .brand { color: inherit; font-size: 18px; font-weight: 800; text-decoration: none; }
+  .lang { display: flex; gap: 8px; }
+  .lang button { min-height: 44px; padding: 0 16px; border: 1.5px solid var(--line); border-radius: 999px; background: var(--card); color: var(--ink); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+  .lang button[aria-pressed="true"] { border-color: var(--accent); background: var(--accent); color: var(--on-accent); }
+  h1 { margin: 0 0 12px; font-size: 28px; font-weight: 800; line-height: 1.35; letter-spacing: -.02em; }
+  h2 { margin: 32px 0 8px; font-size: 19px; line-height: 1.4; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); }
+  .date, footer { color: var(--ink-2); font-size: 14px; }
+  .card { margin: 20px 0; padding: 20px; border: 1.5px solid var(--line); border-radius: 24px; background: var(--card); }
+  .card > :last-child { margin-bottom: 0; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1.5px solid var(--line); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  html[data-lang="ko"] [data-for="en"], html[data-lang="en"] [data-for="ko"] { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <a class="brand" href="./">TesCam Drive</a>
+    <div class="lang"><button type="button" value="ko">한국어</button><button type="button" value="en">English</button></div>
+  </header>
+  <article data-for="ko" lang="ko">
+<h1>Tesla 블랙박스 영상을 휴대폰에서</h1>
+    <p>TesCam Drive는 Tesla USB에 저장된 블랙박스와 감시 모드 영상을 휴대폰에서 바로 보고, 내 Google Drive에 백업하는 앱입니다.</p>
+    <div class="card">
+      <ul>
+        <li>Tesla USB를 휴대폰에 연결해 여러 카메라 영상을 한 화면에서 함께 봅니다.</li>
+        <li>영상에 기록된 속도 등 주행 정보를 재생 화면에 표시합니다.</li>
+        <li>영상을 내 Google Drive에 백업합니다.</li>
+        <li>날짜와 시간을 넣은 영상을 휴대폰에 저장합니다. 번호판과 얼굴을 자동으로 모자이크할 수도 있습니다.</li>
+        <li>Tesla 계정을 연결하면 암호화된 블랙박스 영상도 재생합니다.</li>
+      </ul>
+    </div>
+    <h2>Google 계정과 Tesla 계정을 쓰는 이유</h2>
+    <p><strong>Google 계정</strong>은 영상을 내 Google Drive에 백업할 때 사용합니다. TesCam Drive는 <strong>앱이 만든 파일과 폴더</strong>에만 접근하며, Google Drive의 다른 파일은 볼 수 없습니다.</p>
+    <p><strong>Tesla 계정</strong>은 암호화된 영상을 재생할 때만 필요합니다. Tesla 공식 페이지에서 로그인하며, 영상 내용은 Tesla로 보내지 않습니다.</p>
+    <p>개발사는 영상을 받는 서버를 운영하지 않습니다. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>을 확인해 주세요.</p>
+    <h2 id="support-ko">문의 및 지원</h2>
+    <div class="card">
+      <p>사용 방법, 오류, 결제, 개인정보에 관한 문의와 의견을 메일로 보내 주세요.</p>
+      <p><a href="mailto:mono@mono-frame.com?subject=%5BTesCamDrive%5D"><strong>mono@mono-frame.com</strong></a></p>
+      <p>휴대폰 기종과 앱 버전(설정 화면 맨 아래)을 함께 적어 주시면 더 빨리 확인할 수 있습니다. 카드 번호나 비밀번호는 보내지 마세요.</p>
+    </div>
+    <p class="date">TesCam Drive는 독립적으로 개발된 앱이며 Tesla, Inc.와 제휴 관계가 없고, Tesla, Inc.의 보증이나 후원을 받지 않습니다.</p>
+  </article>
+  <article data-for="en" lang="en">
+<h1>Your Tesla dashcam clips, on your phone</h1>
+    <p>TesCam Drive lets you watch the dashcam and Sentry Mode clips on your Tesla USB drive right on your phone, and back them up to your own Google Drive.</p>
+    <div class="card">
+      <ul>
+        <li>Connect your Tesla USB drive to your phone and watch multiple cameras together on one screen.</li>
+        <li>See driving data recorded in the clip, such as speed, during playback.</li>
+        <li>Back up clips to your own Google Drive.</li>
+        <li>Save clips to your phone with the date and time on the video. License plates and faces can be mosaicked automatically.</li>
+        <li>Connect your Tesla account to play encrypted dashcam clips.</li>
+      </ul>
+    </div>
+    <h2>Why TesCam Drive uses your Google and Tesla accounts</h2>
+    <p>Your <strong>Google Account</strong> is used to back up clips to your own Google Drive. TesCam Drive can access only <strong>the files and folders it created</strong>. It cannot see any other file in your Google Drive.</p>
+    <p>Your <strong>Tesla account</strong> is needed only to play encrypted clips. You sign in on Tesla’s official page, and video content is never sent to Tesla.</p>
+    <p>We do not run any server that receives your videos. See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+    <h2 id="support-en">Contact and support</h2>
+    <div class="card">
+      <p>Email us with questions or feedback about using the app, errors, purchases, or privacy.</p>
+      <p><a href="mailto:mono@mono-frame.com?subject=%5BTesCamDrive%5D"><strong>mono@mono-frame.com</strong></a></p>
+      <p>Including your phone model and the app version (at the bottom of Settings) helps us find the problem faster. Please do not send card numbers or passwords.</p>
+    </div>
+    <p class="date">TesCam Drive is an independent app and is not affiliated with, endorsed by, or sponsored by Tesla, Inc.</p>
+  </article>
+  <footer>
+<p>monoframe · <a href="mailto:mono@mono-frame.com">mono@mono-frame.com</a> · <a href="privacy.html">개인정보처리방침 / Privacy Policy</a></p>
+  </footer>
+</main>
+<script>
+  // 스크립트가 꺼져 있으면 두 언어가 모두 보인다.
+  const set = (lang) => {
+    document.documentElement.lang = document.documentElement.dataset.lang = lang;
+    for (const button of document.querySelectorAll('.lang button')) button.setAttribute('aria-pressed', button.value === lang);
+  };
+  for (const button of document.querySelectorAll('.lang button')) button.addEventListener('click', () => set(button.value));
+  // 앱에서 열면 앱 언어가 `lang`으로 온다. 한국어가 아니면 모두 영어를 먼저 보여 준다.
+  const wanted = new URLSearchParams(location.search).get('lang') || navigator.language;
+  set(/^ko\b/i.test(wanted) ? 'ko' : 'en');
+</script>
+</body>
+</html>
