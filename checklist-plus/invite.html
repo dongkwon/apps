@@ -17,25 +17,25 @@
 <meta name="twitter:card" content="summary">
 <title>Checklist Plus</title>
 <style>
-  :root { --ink: #fff; --ink-2: #9eabb8; --line: #3b4552; --canvas: #1a1f26; --card: #242b35; --mint: #00e5bc; --coral: #fa8072; color-scheme: dark; }
+  :root { --ink: #fff; --ink-2: #9eabb8; --line: #3b4552; --canvas: #1a1f26; --card: #242b35; --accent: #ff6f5c; color-scheme: dark; }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--canvas); color: var(--ink); font: 16px/1.55 Pretendard, system-ui, -apple-system, sans-serif; word-break: keep-all; overflow-wrap: anywhere; -webkit-text-size-adjust: 100%; }
   main { display: flex; flex-direction: column; justify-content: center; min-height: 100vh; min-height: 100svh; max-width: 440px; margin: 0 auto; padding: 24px 20px calc(24px + env(safe-area-inset-bottom)); }
   .card { padding: 28px 22px 22px; border: 1.5px solid var(--line); border-radius: 24px; background: var(--card); }
   .logo { display: block; width: 80px; height: 80px; margin: 0 auto 18px; border-radius: 20px; }
-  .tag { width: fit-content; margin: 0 auto 12px; padding: 4px 12px; border-radius: 999px; background: rgba(250, 128, 114, .18); color: var(--coral); font-size: 13px; font-weight: 700; }
+  .tag { width: fit-content; margin: 0 auto 12px; padding: 4px 12px; border-radius: 999px; background: rgba(255, 111, 92, .18); color: var(--accent); font-size: 13px; font-weight: 700; }
   h1 { margin: 0; font-size: 24px; font-weight: 800; line-height: 1.4; letter-spacing: -.02em; text-align: center; text-wrap: balance; }
   .text { margin: 10px 0 0; color: var(--ink-2); text-align: center; }
   ol { margin: 24px 0 0; padding: 0; list-style: none; counter-reset: step; }
   li { position: relative; padding: 2px 0 16px 42px; counter-increment: step; }
   li:last-child { padding-bottom: 0; }
-  li::before { content: counter(step); position: absolute; z-index: 1; top: 0; left: 0; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--mint); color: var(--canvas); font-size: 14px; font-weight: 800; line-height: 1; }
+  li::before { content: counter(step); position: absolute; z-index: 1; top: 0; left: 0; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: var(--canvas); font-size: 14px; font-weight: 800; line-height: 1; }
   li:not(:last-child)::after { content: ""; position: absolute; top: 28px; bottom: 0; left: 13.25px; width: 1.5px; background: var(--line); }
-  .button { display: flex; align-items: center; justify-content: center; min-height: 52px; margin-top: 24px; padding: 12px 20px; border: 1.5px solid var(--coral); border-radius: 999px; background: var(--coral); color: var(--canvas); font-weight: 700; text-align: center; text-decoration: none; -webkit-tap-highlight-color: transparent; }
+  .button { display: flex; align-items: center; justify-content: center; min-height: 52px; margin-top: 24px; padding: 12px 20px; border: 1.5px solid var(--accent); border-radius: 999px; background: var(--accent); color: var(--canvas); font-weight: 700; text-align: center; text-decoration: none; -webkit-tap-highlight-color: transparent; }
   .button:active { opacity: .8; }
-  #store { border-color: var(--mint); background: transparent; color: var(--mint); }
+  #store { border-color: var(--accent); background: transparent; color: var(--accent); }
   #open:not([hidden]) + #store { margin-top: 10px; }
-  a:focus-visible { outline: 2px solid var(--mint); outline-offset: 3px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
   .help { margin: 14px 8px 0; color: var(--ink-2); font-size: 13px; text-align: center; }
   .help a { color: inherit; }
   [hidden] { display: none !important; }
