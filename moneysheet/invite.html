@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#f6f1e4">
-<!-- 메신저의 미리보기 카드. 가계부 이름은 넣지 않는다. -->
+<!-- 메신저의 미리보기 카드. 가계부 이름은 웹서버로 보내지 않아 넣을 수 없다. -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MoneySheet">
 <meta property="og:title" content="MoneySheet 가계부 초대 · Invitation">
@@ -86,20 +86,20 @@
 <script>
   // 스토어에 출시한 뒤 주소를 넣으면 설치 버튼이 나온다.
   const stores = { android: '', ios: '' };
-  // 제목({ } 안은 형광펜 표시), 꼬리표, 순서, 열기, 설치, 도움말, 잘못된 링크.
+  // 이름을 모를 때의 제목({ } 안은 형광펜 표시), 이름이 있는 제목(@ 자리에 이름), 꼬리표, 순서, 열기, 설치, 도움말, 잘못된 링크.
   const texts = {
-    "ko": ["함께 쓰는 {가계부}에 초대받았어요", "함께 쓰는 가계부", "MoneySheet 앱을 설치하세요.|이 화면으로 돌아와 아래 버튼을 누르세요.|초대받은 Google 계정으로 로그인하세요.", "앱에서 열기", "앱 설치하기", "버튼이 동작하지 않으면 받은 초대 메시지를 모두 복사한 뒤, 앱의 연결 화면에서 붙여 넣으세요.", "초대 링크가 올바르지 않습니다. 보낸 사람에게 링크를 다시 받아 주세요."],
-    "en": ["You’re invited to a shared {ledger}", "Shared ledger", "Install the MoneySheet app.|Come back here and tap the button below.|Sign in with the Google account that was invited.", "Open in the app", "Get the app", "If the button does not work, copy the whole invitation message and paste it on the connect screen in the app.", "This invitation link is not valid. Please ask the sender for a new one."],
-    "ja": ["共有{家計簿}に\u200b招待されました", "共有家計簿", "MoneySheetアプリをインストールします。|この画面に戻り、下のボタンを押します。|招待されたGoogleアカウントでログインします。", "アプリで開く", "アプリを入手", "ボタンが動作しない場合は、招待メッセージをすべてコピーし、アプリの接続画面で貼り付けてください。", "招待リンクが正しくありません。送信者にもう一度リンクをもらってください。"],
-    "zh-Hans": ["您收到了共享{账本}的邀请", "共享账本", "安装 MoneySheet 应用。|返回此页面，点击下方按钮。|使用受邀的 Google 账号登录。", "在应用中打开", "获取应用", "如果按钮无效，请复制整条邀请消息，并在应用的连接页面中粘贴。", "邀请链接无效，请让发送者重新发送链接。"],
-    "zh-Hant": ["您收到了共用{帳本}的邀請", "共用帳本", "安裝 MoneySheet 應用程式。|返回此頁面，點選下方按鈕。|使用受邀的 Google 帳號登入。", "在應用程式中開啟", "取得應用程式", "如果按鈕無效，請複製整則邀請訊息，並在應用程式的連接畫面中貼上。", "邀請連結無效，請讓傳送者重新傳送連結。"],
-    "es": ["Te han invitado a un {libro} compartido", "Libro compartido", "Instala la app MoneySheet.|Vuelve aquí y toca el botón.|Inicia sesión con la cuenta de Google invitada.", "Abrir en la app", "Obtener la app", "Si el botón no funciona, copia todo el mensaje de invitación y pégalo en la pantalla de conexión de la app.", "El enlace no es válido. Pide uno nuevo a quien te invitó."],
-    "ru": ["Вас пригласили в общую {книгу учёта}", "Общая книга учёта", "Установите приложение MoneySheet.|Вернитесь сюда и нажмите кнопку ниже.|Войдите в приглашённый аккаунт Google.", "Открыть в приложении", "Установить приложение", "Если кнопка не работает, скопируйте всё сообщение с приглашением и вставьте его на экране подключения в приложении.", "Ссылка недействительна. Попросите отправителя прислать новую."],
-    "de": ["Du wurdest zu einem gemeinsamen {Haushaltsbuch} eingeladen", "Gemeinsames Haushaltsbuch", "Installiere die App MoneySheet.|Kehre hierher zurück und tippe auf die Schaltfläche.|Melde dich mit dem eingeladenen Google-Konto an.", "In der App öffnen", "App laden", "Wenn die Schaltfläche nicht funktioniert, kopiere die ganze Einladungsnachricht und füge sie in der App auf dem Verbindungsbildschirm ein.", "Der Einladungslink ist ungültig. Bitte den Absender um einen neuen."],
+    "ko": ["함께 쓰는 {가계부}에 초대받았어요", "{‘@’} 가계부에 초대받았어요", "함께 쓰는 가계부", "MoneySheet 앱을 설치하세요.|이 화면으로 돌아와 아래 버튼을 누르세요.|초대받은 Google 계정으로 로그인하세요.", "앱에서 열기", "앱 설치하기", "버튼이 동작하지 않으면 받은 초대 메시지를 모두 복사한 뒤, 앱의 연결 화면에서 붙여 넣으세요.", "초대 링크가 올바르지 않습니다. 보낸 사람에게 링크를 다시 받아 주세요."],
+    "en": ["You’re invited to a shared {ledger}", "You’re invited to the ledger {“@”}", "Shared ledger", "Install the MoneySheet app.|Come back here and tap the button below.|Sign in with the Google account that was invited.", "Open in the app", "Get the app", "If the button does not work, copy the whole invitation message and paste it on the connect screen in the app.", "This invitation link is not valid. Please ask the sender for a new one."],
+    "ja": ["共有{家計簿}に\u200b招待されました", "家計簿{「@」}に\u200b招待されました", "共有家計簿", "MoneySheetアプリをインストールします。|この画面に戻り、下のボタンを押します。|招待されたGoogleアカウントでログインします。", "アプリで開く", "アプリを入手", "ボタンが動作しない場合は、招待メッセージをすべてコピーし、アプリの接続画面で貼り付けてください。", "招待リンクが正しくありません。送信者にもう一度リンクをもらってください。"],
+    "zh-Hans": ["您收到了共享{账本}的邀请", "您收到了账本{“@”}的邀请", "共享账本", "安装 MoneySheet 应用。|返回此页面，点击下方按钮。|使用受邀的 Google 账号登录。", "在应用中打开", "获取应用", "如果按钮无效，请复制整条邀请消息，并在应用的连接页面中粘贴。", "邀请链接无效，请让发送者重新发送链接。"],
+    "zh-Hant": ["您收到了共用{帳本}的邀請", "您收到了帳本{「@」}的邀請", "共用帳本", "安裝 MoneySheet 應用程式。|返回此頁面，點選下方按鈕。|使用受邀的 Google 帳號登入。", "在應用程式中開啟", "取得應用程式", "如果按鈕無效，請複製整則邀請訊息，並在應用程式的連接畫面中貼上。", "邀請連結無效，請讓傳送者重新傳送連結。"],
+    "es": ["Te han invitado a un {libro} compartido", "Te han invitado al libro {«@»}", "Libro compartido", "Instala la app MoneySheet.|Vuelve aquí y toca el botón.|Inicia sesión con la cuenta de Google invitada.", "Abrir en la app", "Obtener la app", "Si el botón no funciona, copia todo el mensaje de invitación y pégalo en la pantalla de conexión de la app.", "El enlace no es válido. Pide uno nuevo a quien te invitó."],
+    "ru": ["Вас пригласили в общую {книгу учёта}", "Вас пригласили в книгу учёта {«@»}", "Общая книга учёта", "Установите приложение MoneySheet.|Вернитесь сюда и нажмите кнопку ниже.|Войдите в приглашённый аккаунт Google.", "Открыть в приложении", "Установить приложение", "Если кнопка не работает, скопируйте всё сообщение с приглашением и вставьте его на экране подключения в приложении.", "Ссылка недействительна. Попросите отправителя прислать новую."],
+    "de": ["Du wurdest zu einem gemeinsamen {Haushaltsbuch} eingeladen", "Du wurdest zum Haushaltsbuch {„@“} eingeladen", "Gemeinsames Haushaltsbuch", "Installiere die App MoneySheet.|Kehre hierher zurück und tippe auf die Schaltfläche.|Melde dich mit dem eingeladenen Google-Konto an.", "In der App öffnen", "App laden", "Wenn die Schaltfläche nicht funktioniert, kopiere die ganze Einladungsnachricht und füge sie in der App auf dem Verbindungsbildschirm ein.", "Der Einladungslink ist ungültig. Bitte den Absender um einen neuen."],
   };
   const locale = navigator.language || 'en';
   const lang = /^zh/i.test(locale) ? (/hant|tw|hk|mo/i.test(locale) ? 'zh-Hant' : 'zh-Hans') : locale.slice(0, 2).toLowerCase();
-  const [headline, tag, steps, open, install, help, invalid] = texts[lang] || texts.en;
+  const [headline, named, tag, steps, open, install, help, invalid] = texts[lang] || texts.en;
   document.documentElement.lang = texts[lang] ? lang : 'en';
 
   const show = (key, value) => {
@@ -109,10 +109,13 @@
     return element;
   };
   function render() {
-    // `#` 뒤의 내용은 웹서버로 가지 않는다. 앱을 여는 데만 쓴다.
+    // `#` 뒤의 내용은 웹서버로 가지 않는다. 제목에 이름을 보여 주고 앱을 여는 데만 쓴다.
     const query = new URLSearchParams(location.hash.slice(1) || location.search);
     const id = query.get('spreadsheetId') || '';
     const name = query.get('sheetName') || '';
+    // 누구나 링크를 고칠 수 있으므로 긴 글은 줄여서 보여 준다.
+    const letters = [...name.trim()];
+    const title = letters.length > 30 ? letters.slice(0, 30).join('') + '…' : letters.join('');
     for (const key of ['tag', 'steps', 'open', 'store', 'help']) document.getElementById(key).hidden = true;
     const valid = /^[A-Za-z0-9_-]{20,}$/.test(id);
     document.body.classList.toggle('invalid', !valid);
@@ -121,9 +124,10 @@
       return;
     }
     show('tag', tag);
-    const [before, word, after] = headline.split(/[{}]/);
+    // 이름에 { } @가 있어도 그대로 보이도록 문장을 나눈 뒤에 넣는다.
+    const [before, word, after] = (title ? named : headline).split(/[{}]/);
     const mark = document.createElement('mark');
-    mark.textContent = word;
+    mark.textContent = title ? word.replace('@', () => title) : word;
     show('title', '').append(before, mark, after);
     show('steps', '').append(...steps.split('|').map((step) => {
       const item = document.createElement('li');
